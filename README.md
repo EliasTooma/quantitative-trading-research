@@ -1,4 +1,4 @@
-# Algorithmic Trading Research
+# Quantitative Trading Research
 
 **Author:** Elias Tooma  
 **Project initiated:** November 2026  
