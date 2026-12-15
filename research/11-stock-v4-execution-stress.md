@@ -52,3 +52,7 @@ Saved output reports 180 exact baseline wrapper reconciliations (maximum differe
 - [Scenario parameters](11-stress-parameters.csv), [execution functions](source/11/38_execution_functions.py), [aggregate analysis notebook](../notebooks/11-execution-stress.ipynb), and [chart reproduction script](11-execution-charts.py).
 
 Saved Cell 43B summary reports 8,573 profitable evaluations and 1,187 qualified evaluations out of 8,640. These are historical simulation evaluations, not independent trades or live performance. The saved notebook prints selected robustness leaders rather than the complete 8,640-row results. Full per-period and per-policy results require original saved artifacts or an authorized replay. No independent historical replay has been performed for this publication.
+
+## Recovered full evaluation artifact
+
+The original saved results CSV was recovered and independently inspected: 8,640 rows, 39 columns, no missing values, no duplicate strategy/scenario/period/cash-policy keys, and finite numeric values. Counts independently reconcile to 8,573 profitable and 1,187 research-target passes. [Period and cash-policy counts](11-period-policy-summary.csv) cover all 12 period/policy combinations. The full source CSV is not yet published; historical replay remains unverified.
