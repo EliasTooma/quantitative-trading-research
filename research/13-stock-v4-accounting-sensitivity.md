@@ -95,3 +95,8 @@ print(policies["COMBINED_21"])
 ```
 
 For a historical simulation, define the wrapper in the original notebook namespace and pass one converted policy to `simulate_case` with the original halt keys. The loader matched all nine saved policies. Eighteen mock calls checked argument routing through both engine branches without running a backtest.
+
+
+## Recorded final review checks
+
+The saved 43K.8H.1 review reports capital identity verified, annualization matched with maximum difference of 0.0 percentage points, benchmark comparison completed, original research integrity passed, 5,355 configurations reviewed and 595 matched portfolios. The review ran zero new backtests and submitted zero broker orders. These are original recorded checks; they do not establish actual settlement dates or independent out-of-sample validity.
