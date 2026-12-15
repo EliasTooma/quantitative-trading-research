@@ -56,3 +56,9 @@ Saved Cell 43B summary reports 8,573 profitable evaluations and 1,187 qualified 
 ## Recovered full evaluation artifact
 
 The original saved results CSV was recovered and independently inspected: 8,640 rows, 39 columns, no missing values, no duplicate strategy/scenario/period/cash-policy keys, and finite numeric values. Counts independently reconcile to 8,573 profitable and 1,187 research-target passes. [Period and cash-policy counts](11-period-policy-summary.csv) cover all 12 period/policy combinations. The full source CSV is not yet published; historical replay remains unverified.
+
+## Independent full CSV verification — December 15, 2026
+
+The original 4,886,484-byte CSV was recovered again and parsed independently. SHA-256: `a94ed02ba2613acb654306124886939e84637559f0d2ac1e6521e8336ef5964a`. All 8,640 rows and 39 columns were present, with no missing values, duplicate evaluation keys or nonfinite numeric values. Each of 192 scenario/period/cash-policy combinations contained 45 strategies. The profitability and qualification counts matched the reported 8,573 and 1,187. All five text columns contained research labels; no path or credential-like strings were found by the text screening. The original Parquet file was also recovered but not compared because the available runtime lacked a Parquet reader.
+
+The [full-results verification script](11-verify-full-results.py) checks these structural and count invariants when supplied the original CSV: `python research/11-verify-full-results.py stress_results.csv` (requires pandas and NumPy). The CSV itself remains unpublished pending file transfer. These checks do not independently replay historical trades.
