@@ -62,7 +62,9 @@ With zero costs and baseline settlement, daily rebalancing had a higher group me
 
 The source is the saved Stock V4 notebook output for stages 43K.8H.0, 43K.8H and 43K.8H.1, following the historical CRSP study through WRDS. The original run logged 595 final-equity and 595 cost controls passing. Its review recorded successful checksum and readback checks for three private result tables. The original run did not save individual sensitivity curves.
 
-For publication, the aggregate checks matched 40 baseline fields against Study 12, verified the 45 scenario and frequency medians against ending equity, and checked counts and capital shares. The original 5,355-row table was unavailable for independent recalculation. No new historical simulation was run.
+[Download all 5,355 portfolio results](13-portfolios.csv). Each row gives one strategy, rebalance interval and scenario. The CSV preserves all 24 result columns from the original Parquet table. The results, paired comparison and aggregate files matched their SHA-256 manifest. The 595 baseline rows matched [Study 12](12-portfolios.csv) on annualized return, Sharpe, maximum drawdown, total trading costs and ending equity. The 45 scenario-by-frequency groups and all nine daily versus 21-session comparisons agreed with the published tables at displayed precision.
+
+Run `python research/verify-studies-12-13.py` from the repository root with NumPy and pandas installed. The [verification script](verify-studies-12-13.py) checks unique portfolio keys, recalculates annualized returns from ending equity, reconciles trading costs, and compares the paired results and group medians with both reports. These checks use saved simulation results. They do not rerun trades, reconstruct daily paths or independently validate market inputs.
 
 Run [13-analysis.py](13-analysis.py) from the repository with Python 3, pandas, NumPy and Matplotlib using `python research/13-analysis.py`. It reads the nine tables linked here and [Study 12’s baseline](12-frequency.csv) and rebuilds the figure.
 
