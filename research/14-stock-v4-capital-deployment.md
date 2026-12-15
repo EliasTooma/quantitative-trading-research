@@ -74,3 +74,42 @@ python research/14-analysis.py
 The [allocation code](14-allocation.py) runs five synthetic tests. The [analysis script](14-analysis.py) checks the exposure audit against Study 12, compares all seven controls with Study 13, recalculates each annualized return from ending equity, verifies paired changes and policy medians, and rebuilds the chart. Annualized return uses 252 trading sessions per year. Sharpe uses daily simple returns, sample standard deviation and a zero risk-free rate. Maximum drawdown includes starting capital in the running peak.
 
 The [diagnostic code](source/14/43K_8I_0_diagnostic.py) omits notebook environment inspection. The [pilot function](source/14/43K_8I_1_pilot.py) omits the automatic invocation. Both require the original notebook state, including strategy targets, historical industry classifications, portfolio curves, accounting results and the [execution engine](source/10/43K_8B_execution_engine.py). The publication checks used saved results and synthetic inputs. No historical simulations were rerun.
+
+## Extended exposure diagnostics
+
+Across all 119 strategies and 2,766 sessions, mean intended cash was 55.8455%. Across the 595 original portfolios, mean actual exposure was 37.1454%, cash 46.7031%, and receivables 16.1515%. These are means, not the policy medians above.
+
+![Annual intended exposure](../Charts/64-capital-annual-exposure.svg)
+
+The annual mean intended exposure peaked in 2017 (53.6989%) and reached its lowest level in 2022 (33.3494%). The annual table is transcribed at four-decimal precision from the saved diagnostic output.
+
+![Target exposure distribution](../Charts/65-capital-exposure-distribution.svg)
+
+The original diagnostic counted 329,154 strategy-session observations. The 30–40% and 40–50% buckets contained 166,268 observations together (50.51%). Only 28 observations fell in the final 90–100% bucket. Bucket labels follow the original right-closed pandas cut intervals; the approximately-zero bucket includes values up to 0.000001 in fractional weights.
+
+| Rebalance sessions | Mean scheduled target | Actual scheduled close | Deployable exposure at scheduled close |
+|---:|---:|---:|---:|
+| 1 | 44.1545% | 36.9257% | 44.0987% |
+| 3 | 44.2083% | 38.6853% | 44.1631% |
+| 5 | 44.2577% | 37.3524% | 44.2080% |
+| 10 | 44.2793% | 36.9351% | 44.2402% |
+| 21 | 44.0111% | 35.7828% | 43.9787% |
+
+Each row averages 119 portfolios. Deployable exposure excludes receivables but can include temporarily nontradable holdings.
+
+![Scheduled target attainment by strategy](../Charts/66-capital-target-attainment.svg)
+
+At the 80% request, four strategies reached the target on 83.3333% of scheduled rebalances; Sector Score, Sector Low Volatility and Recovery never reached it. Recovery reached the 70% request on every scheduled rebalance. These are target construction results, not realized invested fractions.
+
+### Recorded validation
+
+The original pilot output reports zero missing signal dates or assets in the historical industry alignment (2,766 by 782), five of five synthetic allocation tests passed, 56 of 56 configurations completed, zero blocked configurations and seven of seven baseline controls passed. It reports preservation of stock and industry caps, original selections and zero-exposure signals. Original volatility targeting was not preserved when allocation increased. No broker orders, leverage or production approval were reported. These are saved-run checks, not a new historical replay.
+
+### Additional evidence
+
+- [Annual exposure](14-annual-exposure.csv) — 11 annual rows, transcribed from the original diagnostic.
+- [Exposure distribution](14-exposure-distribution.csv) — 11 buckets, original counts and recomputed percentages.
+- [Frequency exposure](14-frequency-exposure.csv) — five means derived from the published execution audit.
+- [Target attainment](14-attainment.csv) — seven strategies and seven requested minimums, derived from the published pilot results.
+
+The supplemental SVGs visualize these tables. The original diagnostic source generates the annual and distribution tables from the private runtime; the published aggregate CSVs alone cannot reconstruct those two tables independently.
