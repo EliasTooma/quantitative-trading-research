@@ -1,0 +1,11 @@
+Policy,Bull Minimum,Recovery Minimum
+ORIGINAL,,
+BULL_60,0.6,
+BULL_70,0.7,
+BULL_80,0.8,
+BULL_90,0.9,
+BULL_100,1,
+DYNAMIC_A,0.7,0.5
+DYNAMIC_B,0.8,0.6
+DYNAMIC_C,0.9,0.7
+DYNAMIC_D,1,0.8
