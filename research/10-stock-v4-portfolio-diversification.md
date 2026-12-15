@@ -12,7 +12,7 @@ The diversification pilot (43K.8I.4) tested two strategies: SINGLE_MEAN_REVERSIO
 
 The following historical mean-reversion results are rounded as reported in the experiment output.
 
-| Policy | Reported return (%) | Sharpe | Maximum drawdown (%) |
+| Policy | Annual return (%) | Sharpe | Maximum drawdown (%) |
 |---|---:|---:|---:|
 | Original | 9.378 | 0.684 | -18.95 |
 | Reweight only | 9.378 | 0.684 | -18.95 |
@@ -69,3 +69,17 @@ The notebook and script are newly authored analysis of the aggregate results, no
 ![exposure](../Charts/46-stock-v4-diversification-exposure.svg)
 
 ![final-equity](../Charts/47-stock-v4-diversification-final-equity.svg)
+
+## Additional diagnostics
+
+![Annualized volatility (%)](../Charts/48-stock-v4-diversification-volatility.svg)
+
+![Mean actual holdings](../Charts/49-stock-v4-diversification-holdings.svg)
+
+![Total costs ($)](../Charts/50-stock-v4-diversification-costs.svg)
+
+![Order count](../Charts/51-stock-v4-diversification-orders.svg)
+
+## Reproducing the aggregate analysis
+
+From the repository root, install Python 3, pandas and matplotlib (`python -m pip install pandas matplotlib`), then run `python research/10-diversification-charts.py --output diversification_charts`. This regenerates ten diagnostic charts from the canonical CSV (styling may differ from the published SVGs). The notebook is a standalone aggregate analysis snapshot. Full backtest reproduction requires original experiment cells, upstream signal and accounting engines, and authorized historical data access. Exact benchmark returns and sample start/end dates were not established from the recovered diversification log and are not invented here.
