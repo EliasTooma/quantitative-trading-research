@@ -53,3 +53,7 @@ The cryptocurrency system was designed independently from the ETF system, allowi
 ---
 
 Additional research entries, experimental results, strategy evaluations, and deployment milestones will be documented as the project progresses.
+
+## December 14, 2026 — Stock V4 diversification pilot
+
+All 16 configurations completed after reconciliation of two initially blocked cases. See [Publication 10](../research/10-stock-v4-portfolio-diversification.md). Historical settlement assumptions remain hypothetical; broker execution was disabled.
