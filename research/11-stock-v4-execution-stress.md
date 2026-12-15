@@ -44,3 +44,11 @@ Saved output reports 180 exact baseline wrapper reconciliations (maximum differe
 ## Source and reproducibility
 
 [Original Cell 43B](source/11/43B_execution_stress.py) is an exact source export. It depends on earlier notebook cells (including backtest38, execute38, TARGETS43, REFERENCE_CURVES43 and OUT43). It is not a standalone runnable backtest. The aggregate CSV is transcribed from the saved rounded scenario table; it does not contain individual security data or daily curves. No licensed data, credentials or private output paths are published. Full independent replay, real-world fills and out-of-sample performance are not established.
+
+## Additional saved evidence
+
+- [Original saved robustness tables](11-saved-robustness-tables.txt): cost survival across all three cash policies, delay and frequency sensitivity, displayed robustness leaders, and all 45 preliminary qualification rows.
+- [Machine-readable qualification results](11-preliminary-qualification.csv): 34 of 45 preliminary passes, verified against saved Cell 43B output.
+- [Scenario parameters](11-stress-parameters.csv), [execution functions](source/11/38_execution_functions.py), [aggregate analysis notebook](../notebooks/11-execution-stress.ipynb), and [chart reproduction script](11-execution-charts.py).
+
+Saved Cell 43B summary reports 8,573 profitable evaluations and 1,187 qualified evaluations out of 8,640. These are historical simulation evaluations, not independent trades or live performance. The saved notebook prints selected robustness leaders rather than the complete 8,640-row results. Full per-period and per-policy results require original saved artifacts or an authorized replay. No independent historical replay has been performed for this publication.
