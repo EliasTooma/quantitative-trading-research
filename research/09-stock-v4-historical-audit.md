@@ -53,3 +53,19 @@ A fixed list of 50 companies still carries survivorship bias. Checking listing d
 The notebook includes the daily audit and eligibility functions, rechecks the two flagged moves using rounded prices, and reconciles all 52 saved audit rows. The table above uses the original run. Repeating the full scan requires the daily price files and exchange calendar.
 
 Copyright © 2026 Elias Tooma. All rights reserved.
+
+
+## Additional audit evidence
+
+The saved historical audit reported 52 dataset checksum passes, 50 PASS and two REVIEW statuses, zero hard data failures, 3,560 corporate action events, and 16 research matrices saved and verified. Stock and benchmark matrices had shapes (5,512, 50) and (5,512, 2). Eligibility lag, pre-listing protection and prefix invariance checks passed at five dates (2015-12-31, 2019-12-31, 2022-12-30, 2024-12-31 and 2025-12-31). These are original recorded checks, not a fresh download or independent verification of vendor data.
+
+| Ticker | Added eligible stock-days |
+|---|---:|
+| NVDA | 976 |
+| AMD | 112 |
+| SOFI | 46 |
+| FCX | 19 |
+| NFLX | 13 |
+| Total | 1,166 |
+
+NVDA accounts for 83.7% of the additions. The counts reconcile to the four period totals and the saved audit notebook. Vendor-level hindsight bias remains unresolved.
