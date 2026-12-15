@@ -55,6 +55,8 @@ The public tables are transcriptions of the original December 14, 2026 Cell 43K.
 - [Regime diagnostics](15-regimes.csv), [policy definitions](15-policies.csv), [sanitized final validation summary](15-validation.json).
 - [Shared execution engine](source/10/43K_8B_execution_engine.py) and [prior allocation pilot](source/14/43K_8I_1_pilot.py) provide upstream context, not the exact Cell 43K.8I.3 implementation.
 
-The exact dynamic allocation source cell and four original Parquet artifacts have not been recovered for publication. Full historical replay remains unverified. No raw licensed market data or private runtime paths are included.
+The four original Parquet artifacts, specification, receipt and checksum manifest were recovered on December 15, 2026. Independent SHA-256 checks matched all six manifest entries. Parquet content inspection and public transfer remain pending; the exact dynamic allocation source cell is still missing. Full historical replay remains unverified. No raw licensed market data or private runtime paths are included.
 
 Run [15-analysis.py](15-analysis.py) with `python research/15-analysis.py` to check the rounded public tables; add `--output dynamic_charts` with Matplotlib installed to regenerate four charts (styling differs). This is newly authored aggregate analysis, not the original trading logic.
+
+The recovered specification confirms stock caps of 12% for SINGLE_SECTOR_SCORE and SINGLE_SECTOR_LOW_VOL, and 15% for the other seven strategies, with STRICT missing-terminal handling. The receipt contains a private runtime path and must be sanitized before publication.
