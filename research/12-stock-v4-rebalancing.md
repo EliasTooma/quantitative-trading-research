@@ -63,3 +63,15 @@ The tables come from saved Stock V4 outputs for stages 43K.8D–43K.8G. Run [the
 The [execution engine](https://github.com/EliasTooma/quantitative-trading-research/blob/00424712d28aff420f9e724ca09b2cd8e30d9e2a/research/source/10/43K_8B_execution_engine.py) and [halt handling](https://github.com/EliasTooma/quantitative-trading-research/blob/00424712d28aff420f9e724ca09b2cd8e30d9e2a/research/source/10/43K_8F_halt_accounting.py) require upstream notebook state. The [metrics script](12-metrics.py) includes the original 43K.8G performance functions and paired comparison logic. With NumPy and pandas installed, run `python research/12-metrics.py` for a synthetic formula check.
 
 Run `python research/verify-studies-12-13.py` from the repository root with NumPy and pandas installed. The [verification script](verify-studies-12-13.py) checks unique portfolio keys, recalculates annualized returns from ending equity, reconciles trading costs, and compares the paired results and group medians with both reports. These checks use saved simulation results. They do not rerun trades, reconstruct daily paths or independently validate market inputs.
+
+
+## Recorded full-grid numerical checks
+
+The saved 43K.8G comparison reports 595 of 595 final-equity matches, maximum equity equation error of 1.8189894035458565e-12, maximum daily return reconciliation error of zero, and maximum daily accounting error of 5.4569682106375694e-12. These are original notebook-reported checks, not independently reconstructed daily curves.
+
+| Full-period frictionless benchmark | Annualized return | Sharpe (zero RF) | Maximum drawdown | Ending equity |
+|---|---:|---:|---:|---:|
+| SPY | 13.4166% | 0.7971 | −33.6999% | $19,911.8837 |
+| QQQ | 18.4932% | 0.8824 | −35.1225% | $32,199.0915 |
+
+Values are transcribed at the displayed precision from the saved 43K.8G output. Benchmark exposure and modeled costs differ from the strategy portfolios.
