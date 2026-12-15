@@ -43,3 +43,7 @@ All reported backtesting and paper-trading results are simulated and do not repr
 Copyright © 2026 Elias Tooma. All rights reserved.
 
 The underlying trading algorithms and proprietary source code are not publicly distributed.
+
+### Latest research
+
+- [10 — Stock V4 Portfolio Diversification](research/10-stock-v4-portfolio-diversification.md)
