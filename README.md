@@ -53,3 +53,5 @@ Selected research logic and sanitized source code may be published. Credentials,
 - [12 — Stock V4 rebalancing frequency and trading halts](research/12-stock-v4-rebalancing.md)
 
 - [13 — Stock V4 trading costs and settlement sensitivity](research/13-stock-v4-accounting-sensitivity.md)
+
+- [14 — Stock V4 capital deployment and exposure limits](research/14-stock-v4-capital-deployment.md)

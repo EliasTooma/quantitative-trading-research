@@ -69,3 +69,7 @@ Published original Cell 43B, order execution functions, 16 scenario parameters, 
 ## Publication 13 — Trading costs and settlement sensitivity
 
 [Publication 13](../research/13-stock-v4-accounting-sensitivity.md) examines 595 portfolios under nine scenarios. At full costs, the 21-session schedule beat daily rebalancing for all 119 strategies. Removing costs narrowed the split to 60 versus 59. The report includes a comparison with Study 12 and documents the limits of the saved results.
+
+## Publication 14 — Capital deployment
+
+[Study 14](../research/14-stock-v4-capital-deployment.md) compares seven strategies under eight exposure policies. The 80% minimum increased annualized returns and deepened drawdowns for all seven strategies. Only two improved their Sharpe ratios. The report includes all 56 portfolio results, the baseline audits and allocation code.
