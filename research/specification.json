@@ -1,0 +1,77 @@
+{
+  "research_stage": "43K.8I.3",
+  "strategies": [
+    "SINGLE_MEAN_REVERSION",
+    "SINGLE_PULLBACK",
+    "SINGLE_RECOVERY",
+    "SINGLE_RISK_SECTOR",
+    "SINGLE_SECTOR_BALANCED",
+    "SINGLE_SECTOR_GROWTH",
+    "SINGLE_SECTOR_LOW_VOL",
+    "SINGLE_SECTOR_SCORE",
+    "SINGLE_STRICT_TREND"
+  ],
+  "policies": {
+    "ORIGINAL": [
+      null,
+      null
+    ],
+    "BULL_60": [
+      0.6,
+      null
+    ],
+    "BULL_70": [
+      0.7,
+      null
+    ],
+    "BULL_80": [
+      0.8,
+      null
+    ],
+    "BULL_90": [
+      0.9,
+      null
+    ],
+    "BULL_100": [
+      1.0,
+      null
+    ],
+    "DYNAMIC_A": [
+      0.7,
+      0.5
+    ],
+    "DYNAMIC_B": [
+      0.8,
+      0.6
+    ],
+    "DYNAMIC_C": [
+      0.9,
+      0.7
+    ],
+    "DYNAMIC_D": [
+      1.0,
+      0.8
+    ]
+  },
+  "frequency": 21,
+  "initial_capital": 5000.0,
+  "stock_caps": {
+    "SINGLE_SECTOR_BALANCED": 0.15,
+    "SINGLE_SECTOR_GROWTH": 0.15,
+    "SINGLE_SECTOR_SCORE": 0.12,
+    "SINGLE_SECTOR_LOW_VOL": 0.12,
+    "SINGLE_RECOVERY": 0.15,
+    "SINGLE_STRICT_TREND": 0.15,
+    "SINGLE_RISK_SECTOR": 0.15,
+    "SINGLE_MEAN_REVERSION": 0.15,
+    "SINGLE_PULLBACK": 0.15
+  },
+  "industry_cap": 0.3,
+  "fee_rate": 0.0001,
+  "slippage_rate": 0.0005,
+  "distribution_settlement": 21,
+  "terminal_settlement": 21,
+  "missing_terminal_policy": "STRICT",
+  "settlement_hypothetical": true,
+  "broker_execution": false
+}

@@ -1,0 +1,8 @@
+{
+  "dynamic_results.parquet": "c372c933eaef02b6a66ed27557f8e80acb584af451943589682b18c936506d7d",
+  "dynamic_aggregate.parquet": "a694fb1c109dcc61dde9d1312804fa06e2f0d8a03ae02a7da54428864a913716",
+  "dynamic_unique_results.parquet": "9922f089389ec24e8d28841f17454f309eab4fd75f7253f0f072fa0ceadae0ec",
+  "position_count_audit.parquet": "35ccf997a948ffe61b2263f9f5cf6085ee4f59d05fa4d358e9d2cb5863eecb67",
+  "specification.json": "57b89ef631c9ff26214cb7a9d24c4b0176f8efead0488e79b388cd746bf7c6c6",
+  "experiment_receipt.json": "a517db27535a011b6f71e56132682d6347397d05a2fe8b5340f469a942fd8bc9"
+}
