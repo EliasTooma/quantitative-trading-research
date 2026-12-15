@@ -61,3 +61,7 @@ All 16 configurations completed after reconciliation of two initially blocked ca
 ## Publication 11 — execution stress testing
 
 Published original Cell 43B, order execution functions, 16 scenario parameters, recent diagnostic aggregate results, nine charts and aggregate analysis notebook. Original historical replay requires upstream notebook state and authorized data.
+
+## Publication 12 — Rebalancing frequency and trading halts
+
+[Publication 12](../research/12-stock-v4-rebalancing.md) compares 119 strategies across five schedules. All 23 halt-related replays involved daily portfolios. The 21-session schedule led on median annualized return over 2015–2025, while 10 sessions led over 2018–2025. The report documents the saved-output checks and limits of independent verification.
