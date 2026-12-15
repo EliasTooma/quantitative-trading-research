@@ -42,7 +42,7 @@ All reported backtesting and paper-trading results are simulated and do not repr
 
 Copyright © 2026 Elias Tooma. All rights reserved.
 
-The underlying trading algorithms and proprietary source code are not publicly distributed.
+Selected research logic and sanitized source code may be published. Credentials, account details, private runtime paths and restricted data are excluded. Publication does not imply production readiness.
 
 ### Latest research
 
