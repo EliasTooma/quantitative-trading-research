@@ -34,3 +34,38 @@ The initial run completed 14 of 16 configurations. Two risk-sector configuration
 Distribution and terminal settlement were modeled at 21 sessions; these timings are hypothetical, not verified historical payment dates. No out-of-sample validation or production approval was reported. The results are historical simulations, not live returns or evidence of future performance. Broker execution was disabled.
 
 Source: saved Stock V4 diversification experiment output and reconciliation summary, December 14, 2026. This report summarizes aggregate results; underlying licensed data and private runtime paths are excluded.
+
+## Complete risk-sector results
+
+| Policy | Annual return (%) | Sharpe | Maximum drawdown (%) |
+|---|---:|---:|---:|
+| ORIGINAL | 6.4083 | 0.6144 | -15.2547 |
+| REWEIGHT_ONLY | 6.4083 | 0.6144 | -15.2547 |
+| MAX_6 | 6.4470 | 0.6299 | -15.7430 |
+| MAX_8 | 4.9933 | 0.5235 | -15.5061 |
+| MAX_10 | 4.7475 | 0.5169 | -13.8121 |
+| MAX_12 | 4.7667 | 0.5310 | -14.8942 |
+| MAX_15 | 4.4849 | 0.5190 | -16.2867 |
+| MAX_20 | 3.7553 | 0.4639 | -17.6922 |
+
+Both strategies achieved their highest annual return with the six-position limit. Neither strategy beat SPY or QQQ in any of these 16 configurations. Volatility fell as position limits increased, but returns generally declined. Mean exposure stayed near 51% for mean reversion and 48% for risk sector. The input matrices covered 2,766 sessions and 782 securities; allocation unit tests passed. The two blocked cases were resolved using an existing verified halt-aware accounting route, without imputing missing prices or synthetic execution prices.
+
+## Supporting artifacts
+
+- [Complete aggregate results (CSV)](10-diversification-results.csv), transcribed at the precision displayed in the reconciled log.
+- [Analysis notebook](../notebooks/10-stock-v4-diversification.ipynb)
+- [Python chart analysis](10-diversification-charts.py)
+
+The notebook and script are newly authored analysis of the aggregate results, not the original strategy implementation. The original implementation is not included in this publication yet.
+
+![sharpe](../Charts/42-stock-v4-diversification-sharpe.svg)
+
+![drawdown](../Charts/43-stock-v4-diversification-drawdown.svg)
+
+![reconciliation](../Charts/44-stock-v4-diversification-reconciliation.svg)
+
+![annual-return](../Charts/45-stock-v4-diversification-annual-return.svg)
+
+![exposure](../Charts/46-stock-v4-diversification-exposure.svg)
+
+![final-equity](../Charts/47-stock-v4-diversification-final-equity.svg)
