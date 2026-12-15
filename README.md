@@ -55,4 +55,4 @@ Selected research logic and sanitized source code may be published. Credentials,
 - [13 — Stock V4 trading costs and settlement sensitivity](research/13-stock-v4-accounting-sensitivity.md)
 
 - [14 — Stock V4 capital deployment and exposure limits](research/14-stock-v4-capital-deployment.md)
-- [15 — Stock V4 dynamic capital allocation](research/15-stock-v4-dynamic-allocation.md)
+- [15 — Stock V4 dynamic capital allocation](research/15-stock-v4-dynamic-allocation.md) — includes recovered original source, full-precision results and experiment provenance.
