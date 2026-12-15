@@ -128,7 +128,7 @@ Specific signal calculations, thresholds, and proprietary parameters are exclude
 | Daily | 24 | 15 | 262.38% |
 | Total | 144 | 26 | — |
 
-![Crypto V1 Timeframe Profitability](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/17-crypto-v1-timeframe-profitability.png?raw=true)
+![Crypto V1 Timeframe Profitability](../Charts/17-crypto-v1-timeframe-profitability.png)
 
 *Figure 1: Profitability distribution across the initial 144 strategy configurations.*
 
@@ -168,7 +168,7 @@ Equal-weight and optimized-weight strategy portfolios were constructed and evalu
 | Equal Crypto Buy & Hold | $3,339.24 | -33.22% | -63.42% | -0.11 |
 | Cash | $5,000.00 | 0.00% | 0.00% | 0.00 |
 
-![Crypto V1 Historical Diagnostic Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/18-crypto-v1-diagnostic-performance.png?raw=true)
+![Crypto V1 Historical Diagnostic Performance](../Charts/18-crypto-v1-diagnostic-performance.png)
 
 *Figure 2: Historical diagnostic performance of Crypto V1 and passive benchmarks.*
 
@@ -239,7 +239,7 @@ The underlying missing intraday observations were not artificially reconstructed
 | Validation | 6.92% | 6.92% | -51.31% | -51.31% |
 | Historical Diagnostic | -7.47% | -7.47% | -35.63% | -35.63% |
 
-![Crypto V2 Historical Data Correction](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/19-crypto-v2-data-correction.png?raw=true)
+![Crypto V2 Historical Data Correction](../Charts/19-crypto-v2-data-correction.png)
 
 *Figure 3: Original and corrected Crypto V2 historical backtesting results.*
 
@@ -296,7 +296,7 @@ The revised strategy also achieved stronger returns and higher reported Sharpe r
 | Estimated Transactions | 326 | 81 | 70 |
 | Estimated Trading Costs | $447.87 | $167.09 | $78.44 |
 
-![Crypto V2 and V3 Diagnostic Comparison](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/20-crypto-v2-v3-diagnostic-comparison.png?raw=true)
+![Crypto V2 and V3 Diagnostic Comparison](../Charts/20-crypto-v2-v3-diagnostic-comparison.png)
 
 *Figure 4: Historical diagnostic portfolio performance comparison between Crypto V2 and Crypto V3.*
 
@@ -333,7 +333,7 @@ A continuous historical simulation was conducted across the complete primary res
 | Estimated Transactions | 274 |
 | Estimated Trading Costs | $593.89 |
 
-![Crypto V3 Continuous Historical Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/21-crypto-v3-continuous-performance.png?raw=true)
+![Crypto V3 Continuous Historical Performance](../Charts/21-crypto-v3-continuous-performance.png)
 
 *Figure 5: Original continuous historical Crypto V3 portfolio simulation.*
 
@@ -353,7 +353,7 @@ Crypto V3 was evaluated across five one-way transaction cost scenarios during th
 | 0.50% | $5,668.70 | 13.37% | -15.04% | 0.44 | $130.16 |
 | 1.00% | $5,535.74 | 10.71% | -15.21% | 0.38 | $257.49 |
 
-![Crypto V3 Transaction Cost Sensitivity](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/22-crypto-v3-transaction-cost-sensitivity.png?raw=true)
+![Crypto V3 Transaction Cost Sensitivity](../Charts/22-crypto-v3-transaction-cost-sensitivity.png)
 
 *Figure 6: Historical diagnostic performance under alternative one-way transaction cost assumptions.*
 
@@ -380,7 +380,7 @@ Each annual simulation was independently initialized with $5,000.
 
 *2026 represents a partial calendar year ending October 31.*
 
-![Crypto V3 Annual Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/23-crypto-v3-annual-performance.png?raw=true)
+![Crypto V3 Annual Performance](../Charts/23-crypto-v3-annual-performance.png)
 
 *Figure 7: Independently initialized annual Crypto V3 historical simulations.*
 

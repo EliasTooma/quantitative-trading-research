@@ -64,7 +64,7 @@ All brokerage capital values represent simulated funds.
 
 ## 4. System Architecture
 
-![Crypto V3 System Architecture](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/25-crypto-v3-system-architecture.png?raw=true)
+![Crypto V3 System Architecture](../Charts/25-crypto-v3-system-architecture.png)
 
 *Figure 1: High-level representation of the cryptocurrency trading infrastructure.*
 
@@ -114,7 +114,7 @@ Specific signal calculations, indicator parameters, allocation thresholds, and e
 
 The cryptocurrency trading controller was developed to distinguish between portfolio evaluation and authorized order execution.
 
-![Crypto V3 Automated Execution Workflow](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/26-crypto-v3-execution-workflow.png?raw=true)
+![Crypto V3 Automated Execution Workflow](../Charts/26-crypto-v3-execution-workflow.png)
 
 *Figure 2: High-level representation of the controlled cryptocurrency execution workflow.*
 
@@ -177,7 +177,7 @@ Accurate financial accounting represented a significant component of the cryptoc
 
 Unlike historical backtesting, brokerage transactions introduced settlement and fee-accounting considerations that required separate operational validation.
 
-![Crypto V3 Fee Accounting and Reconciliation](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/27-crypto-v3-fee-reconciliation.png?raw=true)
+![Crypto V3 Fee Accounting and Reconciliation](../Charts/27-crypto-v3-fee-reconciliation.png)
 
 *Figure 3: High-level representation of cryptocurrency financial accounting and reconciliation.*
 
@@ -260,7 +260,7 @@ This earlier recovery event should not be interpreted as confirmation that all l
 
 The cryptocurrency infrastructure incorporated explicit activation restrictions intended to prevent premature execution.
 
-![Crypto V3 Safety Controls and Activation Requirements](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/28-crypto-v3-safety-and-activation.png?raw=true)
+![Crypto V3 Safety Controls and Activation Requirements](../Charts/28-crypto-v3-safety-and-activation.png)
 
 *Figure 4: High-level representation of the cryptocurrency system's safety controls and execution authorization requirements.*
 
@@ -301,7 +301,7 @@ The latest documented dashboard displayed autonomous trading and order execution
 
 A dedicated cryptocurrency dashboard was developed to provide visibility into portfolio accounting, cryptocurrency holdings, transaction history, performance observations, and operational safety conditions.
 
-![Crypto V3 Operational Paper-Trading Dashboard](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/24-crypto-v3-paper-trading-dashboard.png?raw=true)
+![Crypto V3 Operational Paper-Trading Dashboard](../Charts/24-crypto-v3-paper-trading-dashboard.png)
 
 *Figure 5: Original Crypto V3 operational dashboard screenshot captured on December 4, 2026.*
 

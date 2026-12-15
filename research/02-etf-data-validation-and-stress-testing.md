@@ -65,13 +65,13 @@ The improved historical dataset was used to reassess strategies V1 and V2 agains
 
 ### 3.1 Portfolio Performance
 
-![Improved Dataset Portfolio Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/06-etf-validated-portfolio-value.png?raw=true)
+![Improved Dataset Portfolio Performance](../Charts/06-etf-validated-portfolio-value.png)
 
 SPY generated the highest absolute investment return. However, both systematic strategies demonstrated lower historical volatility and maximum drawdowns.
 
 ### 3.2 Risk-Adjusted Performance
 
-![Risk-Adjusted Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/09-etf-validated-sharpe-ratio.png?raw=true)
+![Risk-Adjusted Performance](../Charts/09-etf-validated-sharpe-ratio.png)
 
 Strategy V2 achieved the highest reported Sharpe ratio among the four portfolios evaluated using the improved dataset.
 
@@ -91,7 +91,7 @@ Four portfolios were evaluated under each scenario, producing 20 strategy-cost c
 | 0.25% | 7.80% | 7.81% | 11.66% | 10.15% |
 | 0.50% | 5.98% | 5.52% | 11.61% | 10.02% |
 
-![Transaction Cost Sensitivity](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/07-etf-transaction-cost-sensitivity.png?raw=true)
+![Transaction Cost Sensitivity](../Charts/07-etf-transaction-cost-sensitivity.png)
 
 The results demonstrated that systematic trading strategies were considerably more sensitive to increasing transaction costs than passive investment benchmarks.
 
@@ -124,7 +124,7 @@ The strategies were evaluated across individual calendar years to investigate pe
 
 *2021 and 2026 represent partial calendar years.*
 
-![Annual Strategy Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/08-etf-annual-performance.png?raw=true)
+![Annual Strategy Performance](../Charts/08-etf-annual-performance.png)
 
 ### 5.1 Downside Protection in 2022
 

@@ -74,7 +74,7 @@ Specific proprietary strategy thresholds and signal parameters are excluded from
 
 ### 3.2 Historical Portfolio Growth
 
-![ETF V3 Strategy Optimization](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/10-etf-v3-equity-curves.png?raw=true)
+![ETF V3 Strategy Optimization](../Charts/10-etf-v3-equity-curves.png)
 
 The historical portfolio comparison illustrates the performance of five active strategy configurations against two passive investment benchmarks.
 
@@ -142,7 +142,7 @@ V3-B was evaluated across five transaction cost scenarios to investigate its sen
 | 0.25% | 8.96% | 11.66% | 10.15% |
 | 0.50% | 7.37% | 11.61% | 10.02% |
 
-![V3-B Transaction Cost Sensitivity](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/11-etf-v3b-cost-sensitivity.png?raw=true)
+![V3-B Transaction Cost Sensitivity](../Charts/11-etf-v3b-cost-sensitivity.png)
 
 The results demonstrated that transaction costs continued to materially affect systematic strategy performance.
 
@@ -156,7 +156,7 @@ At a transaction cost rate of 0.50%, V3-B achieved an annualized return of 7.37%
 
 Annual performance was evaluated to investigate how the selected strategy performed under different historical market conditions.
 
-![V3-B Annual Performance](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/12-etf-v3b-annual-performance.png?raw=true)
+![V3-B Annual Performance](../Charts/12-etf-v3b-annual-performance.png)
 
 The annual performance comparison illustrates changes in relative strategy performance across rising and declining market environments.
 

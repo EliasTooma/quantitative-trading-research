@@ -73,31 +73,31 @@ Strategy V1 recorded 835 estimated asset-level trades during the backtesting per
 
 ### 4.1 Final Portfolio Value
 
-![Final Portfolio Value](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/01-portfolio-value.png?raw=true)
+![Final Portfolio Value](../Charts/01-portfolio-value.png)
 
 The final portfolio values illustrate the cumulative investment performance of both systematic strategies relative to passive investment benchmarks.
 
 ### 4.2 Total Return
 
-![Total Return](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/02-total-return.png?raw=true)
+![Total Return](../Charts/02-total-return.png)
 
 Strategy V2 achieved a total return of 67.31%, compared with 64.60% for Strategy V1.
 
 ### 4.3 Maximum Drawdown
 
-![Maximum Drawdown](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/03-maximum-drawdown.png?raw=true)
+![Maximum Drawdown](../Charts/03-maximum-drawdown.png)
 
 Both systematic strategies experienced substantially smaller historical maximum drawdowns than SPY and the passive 80/20 portfolio.
 
 ### 4.4 Sharpe Ratio
 
-![Sharpe Ratio](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/04-sharpe-ratio.png?raw=true)
+![Sharpe Ratio](../Charts/04-sharpe-ratio.png)
 
 Strategy V2 improved upon Strategy V1 in reported risk-adjusted performance, although the passive 80/20 portfolio achieved the highest Sharpe ratio.
 
 ### 4.5 Annualized Risk and Return
 
-![Annualized Risk and Return](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/05-risk-return.png?raw=true)
+![Annualized Risk and Return](../Charts/05-risk-return.png)
 
 The risk-return comparison illustrates the relationship between reported annualized volatility and annualized investment returns across the four portfolios.
 

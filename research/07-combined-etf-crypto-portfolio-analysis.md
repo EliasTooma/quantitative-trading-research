@@ -57,7 +57,7 @@ All results represent historical simulations and do not reflect live investment 
 
 ## 5. Final Portfolio Value Comparison
 
-![Combined V3 Final Portfolio Value](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/29-combined-v3-final-portfolio-value.png?raw=true)
+![Combined V3 Final Portfolio Value](../Charts/29-combined-v3-final-portfolio-value.png)
 
 Crypto V3 generated the highest historical ending portfolio value, reaching $12,855 from an initial simulated investment of $5,000.
 
@@ -67,7 +67,7 @@ Although the combined portfolio generated lower returns than the standalone cryp
 
 ## 6. Annualized Return Analysis
 
-![Combined V3 Annualized Return](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/30-combined-v3-annualized-return.png?raw=true)
+![Combined V3 Annualized Return](../Charts/30-combined-v3-annualized-return.png)
 
 The combined portfolio achieved a reported annualized return of 22.10%, compared with 20.75% for the SPY benchmark.
 
@@ -77,7 +77,7 @@ The combined allocation also improved annualized returns by 6.75 percentage poin
 
 ## 7. Risk and Return Analysis
 
-![Combined V3 Risk Return Comparison](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/31-combined-v3-risk-return-comparison.png?raw=true)
+![Combined V3 Risk Return Comparison](../Charts/31-combined-v3-risk-return-comparison.png)
 
 Maximum drawdown was used as a primary measure of historical downside risk.
 

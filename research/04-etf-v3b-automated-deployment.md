@@ -36,7 +36,7 @@ The infrastructure was designed to operate independently of the original Google 
 
 The trading platform was developed using separate functional components to improve maintainability, operational reliability, and financial controls.
 
-![ETF V3-B System Architecture](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/14-etf-v3b-system-architecture.png?raw=true)
+![ETF V3-B System Architecture](../Charts/14-etf-v3b-system-architecture.png)
 
 The architecture integrates historical market data, investment signal generation, portfolio valuation, capital protection, execution planning, brokerage reconciliation, and operational monitoring.
 
@@ -62,7 +62,7 @@ The system maintained separate accounting for the strategy's allocated capital, 
 
 All amounts represent simulated brokerage capital rather than actual invested funds.
 
-![ETF V3-B Risk and Capital Controls](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/16-etf-v3b-risk-and-capital-controls.png?raw=true)
+![ETF V3-B Risk and Capital Controls](../Charts/16-etf-v3b-risk-and-capital-controls.png)
 
 *Figure 2: High-level representation of portfolio capital protection, execution controls, and financial reconciliation.*
 
@@ -108,7 +108,7 @@ The system incorporated portfolio valuation, transaction planning, execution sch
 
 ### 6.1 Rebalancing Workflow
 
-![ETF V3-B Automated Rebalancing Workflow](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/15-etf-v3b-rebalancing-workflow.png?raw=true)
+![ETF V3-B Automated Rebalancing Workflow](../Charts/15-etf-v3b-rebalancing-workflow.png)
 
 *Figure 3: High-level representation of the automated portfolio rebalancing process.*
 
@@ -237,7 +237,7 @@ The HOLD decision demonstrated that the system did not need to submit orders sim
 
 A monitoring dashboard provides visibility into the automated ETF paper-trading system.
 
-![ETF V3-B Operational Paper-Trading Dashboard](https://github.com/EliasTooma/algorithmic-trading-research/blob/main/Charts/13-etf-v3b-paper-trading-dashboard.png?raw=true)
+![ETF V3-B Operational Paper-Trading Dashboard](../Charts/13-etf-v3b-paper-trading-dashboard.png)
 
 *Figure 4: Original operational dashboard screenshot captured in December 2026.*
 
