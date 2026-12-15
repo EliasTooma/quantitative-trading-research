@@ -1,0 +1,58 @@
+# 15 · Dynamic capital allocation by market regime
+
+Increasing exposure only in favorable regimes raised historical returns for seven of nine standalone strategies under every non-original policy. However, the original mean-reversion strategy retained the highest Sharpe ratio, and none of the 67 simulated target configurations beat either benchmark in annualized return.
+
+## Experiment design
+
+Cell 43K.8I.3 tested nine standalone strategies and ten allocation policies on the Stock V4 historical research framework (2015–2025, 2,766 sessions). Each portfolio started at $5,000 and rebalanced every 21 sessions. The industry cap was 30%; fees and slippage were 1 and 5 basis points per side respectively. Both distribution and terminal settlement used hypothetical 21-session delays. No new security selection or leverage was permitted. Original defensive targets and security selections were preserved; original volatility targets were overridden. Original target objects and engine were not modified.
+
+The [policy table](15-policies.csv) records the requested bull and recovery minimums. Blank means retain the original regime allocation. BULL_60 through BULL_100 change only the bull request; DYNAMIC_A through DYNAMIC_D request bull/recovery pairs of 70/50, 80/60, 90/70 and 100/80 percent. Requested exposure is not realized exposure.
+
+## Timing and capacity
+
+Of 132 scheduled rebalances, 110 were bull, 18 defensive and four recovery. The original run reports regime reconstruction and signal-before-execution checks passed. Across the broader 119-strategy universe, mean scheduled position counts were 5.9703, 4.1938 and 5.3070 in bull, defensive and recovery regimes respectively; maximum counts were eight, six and six. These diagnostics are not limited to the nine pilot strategies. Only four recovery rebalances provide little evidence about recovery-specific policies.
+
+## Policy results
+
+![Median annualized return](../Charts/67-dynamic-allocation.svg)
+![Median Sharpe](../Charts/68-dynamic-allocation.svg)
+![Median maximum drawdown](../Charts/69-dynamic-allocation.svg)
+![Median actual exposure](../Charts/70-dynamic-allocation.svg)
+
+| Policy | Median annual return | Median Sharpe | Median drawdown | Median exposure | Improved Sharpe |
+|---|---:|---:|---:|---:|---:|
+| Original | 4.2326% | 0.3746 | −22.6836% | 47.8958% | 0 |
+| Bull 60 | 4.9210% | 0.3751 | −30.2619% | 57.3670% | 2 |
+| Bull 70 | 5.3024% | 0.3705 | −31.4079% | 63.5593% | 4 |
+| Bull 80 | 5.3602% | 0.3588 | −31.4079% | 69.5876% | 2 |
+| Bull 90 | 5.4632% | 0.3513 | −31.4079% | 69.5876% | 2 |
+| Bull 100 | 5.4632% | 0.3513 | −31.4079% | 69.5876% | 2 |
+| Dynamic A | 5.2555% | 0.3679 | −31.4079% | 64.0637% | 3 |
+| Dynamic B | 5.2192% | 0.3518 | −31.4079% | 70.2727% | 2 |
+| Dynamic C | 5.2127% | 0.3395 | −31.4079% | 70.5243% | 2 |
+| Dynamic D | 5.2127% | 0.3395 | −31.4079% | 70.6754% | 2 |
+
+All nine strategies are included in each policy median, including reused results. The return improvement count is seven for every non-original policy. Median differences are not paired effects.
+
+## Strategy-level findings
+
+Risk sector BULL_90 and BULL_100 both displayed 10.9964% annualized return, 0.6261 Sharpe and −25.1622% maximum drawdown, compared with original 6.4083%, 0.6144 and −15.2547%. BULL_60 had the highest risk-sector Sharpe (0.6364) and 8.1790% return. Original mean reversion had the highest overall Sharpe (0.6842), 9.3780% annualized return and −18.9545% drawdown. All nine alternative policies reused its original target result; the same occurred for pullback. Reuse is based on original logged target identity, not equality of rounded metrics. Some separately simulated configurations display identical metrics.
+
+SPY and QQQ annualized returns were 13.416631% and 18.493213% respectively. Neither benchmark was exceeded. These are historical, frictionless benchmark comparisons, not risk-matched tests.
+
+## Validation and limitations
+
+The original run reported 90 completed configurations, 67 actual simulations, 23 identical-target reuses, zero blockers and nine original controls passed. The four saved Parquet tables (90 results, 10 aggregate, 67 unique results, 357 position-count rows) reportedly passed exact readback. Original research integrity passed. No production approval, broker orders, independent holdout, verified settlement timing or automatic research pointer advancement was reported. Individual equity curves were not saved. The related strategies and policies share the same historical sample; no independent significance claim is made.
+
+## Evidence and reproduction
+
+The public tables are transcriptions of the original December 14, 2026 Cell 43K.8I.3 output, not full-precision Parquet exports.
+
+- [All 90 logged configurations](15-results.csv) — displayed return, Sharpe, drawdown, exposure and simulation/reuse status.
+- [Ten policy aggregates](15-aggregate.csv) — original four-decimal medians and counts.
+- [Risk sector and mean reversion details](15-detailed.csv) — 20 rows.
+- [Top 15 by return](15-top-return.csv), [top 15 by Sharpe](15-top-sharpe.csv), [best Sharpe per strategy](15-best-sharpe.csv) — original displayed rankings.
+- [Regime diagnostics](15-regimes.csv), [policy definitions](15-policies.csv), [sanitized final validation summary](15-validation.json).
+- [Shared execution engine](source/10/43K_8B_execution_engine.py) and [prior allocation pilot](source/14/43K_8I_1_pilot.py) provide upstream context, not the exact Cell 43K.8I.3 implementation.
+
+The exact dynamic allocation source cell and four original Parquet artifacts have not been recovered for publication. Full historical replay remains unverified. No raw licensed market data or private runtime paths are included.
