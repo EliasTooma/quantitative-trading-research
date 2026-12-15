@@ -57,3 +57,7 @@ Additional research entries, experimental results, strategy evaluations, and dep
 ## December 14, 2026 — Stock V4 diversification pilot
 
 All 16 configurations completed after reconciliation of two initially blocked cases. See [Publication 10](../research/10-stock-v4-portfolio-diversification.md). Historical settlement assumptions remain hypothetical; broker execution was disabled.
+
+## Publication 11 — execution stress testing
+
+Published original Cell 43B, order execution functions, 16 scenario parameters, recent diagnostic aggregate results, nine charts and aggregate analysis notebook. Original historical replay requires upstream notebook state and authorized data.
