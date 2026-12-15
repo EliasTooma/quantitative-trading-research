@@ -1,0 +1,46 @@
+# Stock V4 — Execution and transaction cost stress testing
+
+## Scope
+
+This report documents original notebook Cell 43B, an earlier 45-candidate stress experiment, not the later 119-strategy historical grid. Results are historical simulations, not live performance.
+
+## Method
+
+The baseline executes at the next session open, rebalances every 10 sessions and assumes approximately 0.12% round-trip costs. Sixteen unique scenarios vary cost multipliers (1, 2, 3, 5, 10), additional delays (0–3 sessions), rebalance frequency (5, 10, 15, 20 sessions) and combined adverse conditions. Four period evaluations per candidate and scenario produce 2,880 execution scenarios, with three cash-policy evaluations per scenario. 2,700 new backtests and 180 reused baseline curves are distinct from the 180 wrapper reconciliation backtests.
+
+## Results
+
+Recent diagnostic 2025–2026, TREASURY_NET25 cash policy, means across 45 candidates:
+
+| Scenario | Annual return % | Sharpe | Qualified |
+|---|---:|---:|---:|
+| Baseline | 17.2675 | 1.4132 | 34 |
+| 2x cost | 16.5710 | 1.3617 | 29 |
+| 5x cost | 14.5150 | 1.2069 | 16 |
+| 10x cost | 11.1975 | 0.9489 | 0 |
+| One additional session delay | 11.1953 | 0.9564 | 0 |
+| Combined severe | 9.0886 | 0.7779 | 0 |
+
+The one-session delay reduced mean annual return by 6.0722 percentage points, similar to the 10x cost stress (6.0700 points). Under the zero-interest cash policy, 45/45 candidates remained profitable across all tested periods at 5x costs, 44/45 at 10x costs, and 39/45 under combined severe stress. Profitability does not imply qualification or future profitability.
+
+## Validation
+
+Saved output reports 180 exact baseline wrapper reconciliations (maximum difference zero), 540 baseline metric reconciliations, 543,060 delay allocation checks, 540 delay prefix checks, and 2,156,400 daily curve integrity checks. Original execution engine preserved, no leverage, no broker orders. These are original notebook-reported checks, not a fresh independent replay.
+
+## Aggregate results and figures
+
+[All 16 scenario summaries](11-execution-stress-results.csv)
+
+![Annual return](../Charts/52-stock-v4-execution-stress.svg)
+
+![Sharpe](../Charts/53-stock-v4-execution-stress.svg)
+
+![Drawdown](../Charts/54-stock-v4-execution-stress.svg)
+
+![Trading costs](../Charts/55-stock-v4-execution-stress.svg)
+
+![Qualified strategies](../Charts/56-stock-v4-execution-stress.svg)
+
+## Source and reproducibility
+
+[Original Cell 43B](source/11/43B_execution_stress.py) is an exact source export. It depends on earlier notebook cells (including backtest38, execute38, TARGETS43, REFERENCE_CURVES43 and OUT43). It is not a standalone runnable backtest. The aggregate CSV is transcribed from the saved rounded scenario table; it does not contain individual security data or daily curves. No licensed data, credentials or private output paths are published. Full independent replay, real-world fills and out-of-sample performance are not established.
