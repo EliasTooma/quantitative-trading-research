@@ -56,3 +56,5 @@ The public tables are transcriptions of the original December 14, 2026 Cell 43K.
 - [Shared execution engine](source/10/43K_8B_execution_engine.py) and [prior allocation pilot](source/14/43K_8I_1_pilot.py) provide upstream context, not the exact Cell 43K.8I.3 implementation.
 
 The exact dynamic allocation source cell and four original Parquet artifacts have not been recovered for publication. Full historical replay remains unverified. No raw licensed market data or private runtime paths are included.
+
+Run [15-analysis.py](15-analysis.py) with `python research/15-analysis.py` to check the rounded public tables; add `--output dynamic_charts` with Matplotlib installed to regenerate four charts (styling differs). This is newly authored aggregate analysis, not the original trading logic.
