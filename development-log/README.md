@@ -65,3 +65,7 @@ Published original Cell 43B, order execution functions, 16 scenario parameters, 
 ## Publication 12 — Rebalancing frequency and trading halts
 
 [Publication 12](../research/12-stock-v4-rebalancing.md) compares 119 strategies across five schedules. All 23 halt-related replays involved daily portfolios. The 21-session schedule led on median annualized return over 2015–2025, while 10 sessions led over 2018–2025. The report documents the saved-output checks and limits of independent verification.
+
+## Publication 13 — Trading costs and settlement sensitivity
+
+[Publication 13](../research/13-stock-v4-accounting-sensitivity.md) examines 595 portfolios under nine scenarios. At full costs, the 21-session schedule beat daily rebalancing for all 119 strategies. Removing costs narrowed the split to 60 versus 59. The report includes a comparison with Study 12 and documents the limits of the saved results.

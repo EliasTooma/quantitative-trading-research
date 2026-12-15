@@ -51,3 +51,5 @@ Selected research logic and sanitized source code may be published. Credentials,
 - [11 — Stock V4 execution and transaction cost stress testing](research/11-stock-v4-execution-stress.md)
 
 - [12 — Stock V4 rebalancing frequency and trading halts](research/12-stock-v4-rebalancing.md)
+
+- [13 — Stock V4 trading costs and settlement sensitivity](research/13-stock-v4-accounting-sensitivity.md)
