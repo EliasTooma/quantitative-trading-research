@@ -56,7 +56,7 @@ Both strategies achieved their highest annual return with the six-position limit
 - [Analysis notebook](../notebooks/10-stock-v4-diversification.ipynb)
 - [Python chart analysis](10-diversification-charts.py)
 
-The notebook and script are newly authored analysis of the aggregate results, not the original strategy implementation. The original implementation is not included in this publication yet.
+The notebook and script are newly authored analysis of the aggregate results, not the original strategy implementation. The original diversification and reconciliation cells are now included below.
 
 ![sharpe](../Charts/42-stock-v4-diversification-sharpe.svg)
 
@@ -82,4 +82,16 @@ The notebook and script are newly authored analysis of the aggregate results, no
 
 ## Reproducing the aggregate analysis
 
-From the repository root, install Python 3, pandas and matplotlib (`python -m pip install pandas matplotlib`), then run `python research/10-diversification-charts.py --output diversification_charts`. This regenerates ten diagnostic charts from the canonical CSV (styling may differ from the published SVGs). The notebook is a standalone aggregate analysis snapshot. Full backtest reproduction requires original experiment cells, upstream signal and accounting engines, and authorized historical data access. Exact benchmark returns and sample start/end dates were not established from the recovered diversification log and are not invented here.
+From the repository root, install Python 3, pandas and matplotlib (`python -m pip install pandas matplotlib`), then run `python research/10-diversification-charts.py --output diversification_charts`. This regenerates ten diagnostic charts from the canonical CSV (styling may differ from the published SVGs). The notebook is a standalone aggregate analysis snapshot. Full backtest reproduction requires the original notebook runtime, upstream research state, and authorized historical data access. Exact benchmark returns and sample start/end dates were not established from the recovered diversification log and are not invented here.
+
+## Original research source
+
+- [43K_8I_4_diversification.py](source/10/43K_8I_4_diversification.py)
+- [43K_8I_4B_reconciliation.py](source/10/43K_8I_4B_reconciliation.py)
+- [43K_8B_execution_engine.py](source/10/43K_8B_execution_engine.py)
+- [43K_8_accounting_foundation.py](source/10/43K_8_accounting_foundation.py)
+- [43K_7B_portfolio_construction.py](source/10/43K_7B_portfolio_construction.py)
+- [43K_7_signal_reconstruction.py](source/10/43K_7_signal_reconstruction.py)
+- [43K_8F_halt_accounting.py](source/10/43K_8F_halt_accounting.py)
+
+These are notebook-cell exports, not standalone programs. Private storage paths and the private raw-data filename were replaced with relative placeholders. The signal and portfolio correction cells require their original upstream source or verified checkpoint and notebook namespace; they are not complete standalone signal implementations. Licensed input data and notebook outputs are not included. Full historical replay has not been independently performed for this publication.
