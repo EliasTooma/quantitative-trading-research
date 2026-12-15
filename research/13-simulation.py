@@ -79,3 +79,19 @@ def simulate_case(strategy, frequency, policy, *, halt_keys, capital=5000.0):
 
     return curve
 
+
+def load_policies(path):
+    """Convert published multiplier and lag columns to notebook keys and types."""
+    import csv
+    def lag(raw):
+        return None if raw.strip() == "" else int(raw)
+    policies = {}
+    with open(path, newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            name = row["Scenario"]
+            if name in policies:
+                raise ValueError("Duplicate scenario")
+            policies[name] = dict(cost=float(row["cost_multiplier"]),
+                                  distribution=lag(row["distribution_lag"]),
+                                  terminal=lag(row["terminal_lag"]))
+    return policies

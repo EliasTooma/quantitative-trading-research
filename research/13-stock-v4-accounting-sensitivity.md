@@ -49,13 +49,22 @@ Daily mean reversion produced the highest annualized return, 10.4924%, with zero
 
 The scenarios share strategies and historical observations. These rankings are descriptive and have no independent holdout. Actual payment dates were not verified. Zero trading costs provide a sensitivity test, and the assumed delays do not establish real settlement rules.
 
+## What the headline comparison leaves out
+
+With zero costs and baseline settlement, daily rebalancing had a higher group median annualized return than 21-session rebalancing (3.7614% versus 3.6574%). Pairing each strategy with itself gives a different comparison. Daily won 59 times, lost 60 times and had a median disadvantage of 0.0234 percentage points. The group medians describe two distributions. The paired comparison measures how the same strategies changed.
+
+- [Full-cost leaders](13-full-cost-leaders.csv). Among the three joint settlement delays at full trading costs, all 15 highest Sharpe results used 21-session rebalancing. Six distinct strategies appear because the same strategy can rank at several delays. Standalone mean reversion with a 21-session delay returned 9.3780% annualized with a 0.6842 Sharpe and −18.9545% maximum drawdown. The 42-session delay also displayed a 0.6842 Sharpe at four decimals.
+- [Consistency across schedules](13-robustness.csv). With full costs and both receivables released after 21 sessions, the 25% strict trend and 75% risk sector blend led the 119 strategies by median Sharpe across five schedules (0.4865). Its median annualized return was 4.4540%. Only the 20 highest median Sharpe rows were printed. These results measure sensitivity to schedules within the same historical sample.
+- [Correlation matrix](13-correlations.csv). Across 595 portfolios in that same scenario, annualized return correlated −0.6923 with order count and −0.6414 with costs. The portfolios share signals and market observations. These associations alone cannot establish causality.
+- [Cost burden](13-cost-burden.csv). Median cumulative fees and slippage amounted to 26.8583% of initial capital for daily portfolios and 4.5624% for 21-session portfolios. These percentages measure cumulative costs over 2015–2025 relative to the original $5,000.
+
 ## Evidence and reproduction
 
-The source is the saved Stock V4 notebook output for stages 43K.8H and 43K.8H.1, following the historical CRSP study through WRDS. The original run logged 595 final-equity and 595 cost controls passing. Its review recorded successful checksum and readback checks for three private result tables. The original run did not save individual sensitivity curves.
+The source is the saved Stock V4 notebook output for stages 43K.8H.0, 43K.8H and 43K.8H.1, following the historical CRSP study through WRDS. The original run logged 595 final-equity and 595 cost controls passing. Its review recorded successful checksum and readback checks for three private result tables. The original run did not save individual sensitivity curves.
 
 For publication, the aggregate checks matched 40 baseline fields against Study 12, verified the 45 scenario and frequency medians against ending equity, and checked counts and capital shares. The original 5,355-row table was unavailable for independent recalculation. No new historical simulation was run.
 
-Run [13-analysis.py](13-analysis.py) from the repository with Python 3, pandas, NumPy and Matplotlib using `python research/13-analysis.py`. It reads the five tables below and [Study 12’s baseline](12-frequency.csv) and rebuilds the figure.
+Run [13-analysis.py](13-analysis.py) from the repository with Python 3, pandas, NumPy and Matplotlib using `python research/13-analysis.py`. It reads the nine tables linked here and [Study 12’s baseline](12-frequency.csv) and rebuilds the figure.
 
 | File | Contents |
 |---|---|
@@ -64,5 +73,23 @@ Run [13-analysis.py](13-analysis.py) from the repository with Python 3, pandas, 
 | [Summary](13-summary.csv) | Matched comparisons, capital shares, benchmark counts and daily versus 21-session results |
 | [Effects](13-effects.csv) | Median paired changes and interactions by frequency |
 | [Leaders](13-leaders.csv) | Top 15 by return and top 15 by Sharpe, with possible overlap |
+| [Full-cost leaders](13-full-cost-leaders.csv) | 15 highest Sharpe results across the three combined settlement delays at full cost |
+| [Robustness](13-robustness.csv) | Top 20 strategies by median Sharpe across the five schedules under COMBINED_21 |
+| [Correlations](13-correlations.csv) | Pearson correlations across the 595 COMBINED_21 portfolios |
+| [Cost burden](13-cost-burden.csv) | Cumulative baseline costs as a percentage of starting capital |
+
+## Loading the simulation policies
 
 [13-simulation.py](13-simulation.py) preserves the original scenario wrapper with two enclosing variables exposed as keyword arguments. It requires the notebook’s targets, engine inputs, halt keys and policy, cost constants, [standard engine](source/10/43K_8B_execution_engine.py) and [halt engine](source/10/43K_8F_halt_accounting.py). It cannot replay the study from the public tables alone.
+
+The policy loader maps the CSV columns to the engine’s dictionary keys, converts delays to integers and maps blank delays to Python’s None. Run this example from the repository root.
+
+```python
+import runpy
+
+wrapper = runpy.run_path("research/13-simulation.py")
+policies = wrapper["load_policies"]("research/13-policies.csv")
+print(policies["COMBINED_21"])
+```
+
+For a historical simulation, define the wrapper in the original notebook namespace and pass one converted policy to `simulate_case` with the original halt keys. The loader matched all nine saved policies. Eighteen mock calls checked argument routing through both engine branches without running a backtest.

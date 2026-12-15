@@ -37,6 +37,31 @@ for col, scenario in [('Cost_removal_pp','ZERO_COST'),('Settlement_pp','COMBINED
 for rank, field, peak in [('return','Annual_pct','Highest_Return'),('sharpe','Sharpe','Highest_Sharpe')]:
     v = leaders[leaders.Ranking==rank][field]
     assert len(v)==15 and v.is_monotonic_decreasing and v.max()==s[peak].max()
+# Check the additional saved-output tables and policy conversion.
+import runpy
+loader = runpy.run_path(str(root / '13-simulation.py'))['load_policies']
+policies = loader(root / '13-policies.csv')
+assert set(policies) == set(p.index)
+for name, policy in policies.items():
+    expected_cost = 0 if name.startswith('ZERO_COST') else 0.5 if name == 'HALF_COST' else 1
+    delay = int(name.split('_')[-1]) if name[-1].isdigit() else None
+    assert policy == dict(cost=expected_cost,
+                          distribution=None if name == 'TERMINAL_21' else delay,
+                          terminal=None if name == 'DISTRIBUTION_21' else delay)
+full = read('full-cost-leaders')
+assert len(full) == 15 and full.Sharpe.is_monotonic_decreasing
+assert full.Frequency.eq(21).all() and full.Strategy.nunique() == 6
+assert set(full.Scenario) == {'COMBINED_10','COMBINED_21','COMBINED_42'}
+robust = read('robustness')
+assert robust.Strategy.nunique() == len(robust) == 20
+assert robust.Frequencies.eq(5).all() and robust.Median_Sharpe.is_monotonic_decreasing
+corr = read('correlations').set_index('Metric')
+assert corr.shape == (7,7) and corr.index.equals(corr.columns)
+np.testing.assert_allclose(corr, corr.T)
+np.testing.assert_allclose(np.diag(corr), 1)
+burden = read('cost-burden').set_index('Frequency').sort_index()
+assert burden.index.equals(base.index)
+np.testing.assert_allclose(burden.median_pct, base.Median_Costs / 5000 * 100, atol=.000052, rtol=0)
 print('Passed aggregate checks including', len(fields)*len(base), 'baseline fields')
 plt.rcParams.update({'svg.hashsalt':'stock-v4-13','font.size':10,'text.color':'#19364b'})
 fig, (ax,bx) = plt.subplots(1,2,figsize=(11.5,5.2))
