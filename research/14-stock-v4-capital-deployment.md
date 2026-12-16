@@ -8,6 +8,8 @@ The tradeoff varied considerably. Recovery gained 3.0492 percentage points of an
 
 ![Changes in annualized return and drawdown depth at the 80% target for each strategy](../Charts/63-capital-deployment.svg)
 
+**December 16 follow-up.** The reconstruction audit reproduced all nine performance measures for each of the 56 configurations. Across all strategies, the policies produced 39 distinct daily equity histories at the tolerance described below.
+
 ## Why did the portfolios hold cash?
 
 [Study 13](13-stock-v4-accounting-sensitivity.md) found that releasing receivables left much of the newly available money in cash. To investigate, the first stage examined 119 strategies over 2,766 sessions. Across 329,154 target observations, the strategies requested 44.1545% exposure on average.
@@ -79,6 +81,29 @@ The original policy led for five strategies. Recovery reached its highest Sharpe
 
 None of the 56 annualized returns exceeded either frictionless, reinvested benchmark from Study 12 (SPY and QQQ). The strategies carried cash and incurred costs, so their exposures differed from those controls. The highest annualized return in the pilot came from Risk Sector at 90% and above. The 60% policy had a shallower maximum drawdown and a higher Sharpe ratio. The seven strategies share the same historical period. The study used no independent holdout and did not verify actual settlement dates. These results cannot establish a production allocation rule.
 
+## Historical reconstruction review · December 16, 2026
+
+The pilot saved summary tables and discarded its working daily curves. We subsequently reconstructed 53 of the 56 configurations from the archived inputs and code. For the other three, we checked later zero-interest histories from experiment 43K.8J.2B against the original controls.
+
+| Source of daily histories | Configurations | Daily rows |
+|---|---:|---:|
+| Reconstructed original controls (Sector Balanced, Recovery, Sector Score and Sector Low Volatility) | 4 | 11,064 |
+| Reconstructed minimum-exposure policies (seven levels for each of seven strategies) | 49 | 135,534 |
+| Later histories matching the original Risk Sector, Sector Growth and Strict Trend controls | 3 | 8,298 |
+| **Total** | **56** | **154,896** |
+
+Each history covers 2,766 sessions from January 2, 2015 through December 31, 2025, with 132 scheduled rebalances. We checked daily equity against cash, invested capital and receivables. We also reconciled daily returns, trading costs and the modeled 21-session settlement lag.
+
+**All 504 recalculated values matched the [published pilot results](14-results.csv) exactly.** For each configuration we checked annualized return, Sharpe ratio, maximum drawdown, ending equity, mean exposure, mean cash, mean receivables, order count and trading costs. The seven original controls also matched all 63 corresponding measures in [Study 13](13-portfolios.csv) under the 21-session combined settlement scenario.
+
+### How many different equity histories did the policies produce?
+
+We compared all 1,540 pairs of daily equity histories. Two histories counted as equivalent when the absolute difference in account value stayed at or below $0.0000001 on **every** date. The largest difference within any group was below $0.000000001. Every pair in different groups diverged by more than $1 on at least one date.
+
+Counting each strategy separately gave 40 histories. Pooling strategies gave **39 distinct equity histories**. Sector Balanced and Sector Growth converged at the 90%, 95% and 100% minimum settings. All six of those configurations shared one equity trajectory at the stated tolerance. We retain all 56 policy rows so readers can see where increasing the requested exposure stopped changing performance.
+
+The original daily exports were unavailable for a direct comparison. Matching summary measures cannot establish original day-by-day identity, and matching equity cannot establish identical holdings. Orders are daily counts. Individual security fills remain unavailable. This review adds reproducibility evidence for the same historical period. It provides no new out-of-sample or live trading evidence.
+
 ## Evidence and reproduction
 
 The original simulation used CRSP data through WRDS. The public files contain portfolio-level outputs. The first notebook stage audited baseline exposure, the second ran the pilot in memory, and the following stage saved and read back the four result tables. All four original Parquet files matched their SHA-256 manifest. The CSV exports preserved every field and row in a round-trip check.
@@ -105,7 +130,7 @@ The [allocation code](14-allocation.py) runs five synthetic tests. The [analysis
 
 The [independent checks](14-independent-checks.py) test 2,000 seeded synthetic portfolios against feasible exposure, stock limits, industry limits and unchanged selections. They also reproduce the six-stock example and regenerate the transition table. The [sensitivity script](14-sensitivity.py) rebuilds the other four comparison tables. The [chart script](14-charts.py) recreates figures 64–66. The [audit](14-audit.py) checks the supplementary data, chart labels, links and shared Study 15 controls. Run these commands with the full repository available.
 
-The [diagnostic code](source/14/43K_8I_0_diagnostic.py) omits notebook environment inspection. The [pilot function](source/14/43K_8I_1_pilot.py) omits the automatic invocation. Both require the original notebook state, including strategy targets, historical industry classifications, portfolio curves, accounting results and the [execution engine](source/10/43K_8B_execution_engine.py). The publication checks used saved results and synthetic inputs. No historical simulations were rerun.
+The [diagnostic code](source/14/43K_8I_0_diagnostic.py) omits notebook environment inspection. The [pilot function](source/14/43K_8I_1_pilot.py) omits the automatic invocation. Both require the original notebook state, including strategy targets, historical industry classifications, portfolio curves, accounting results and the [execution engine](source/10/43K_8B_execution_engine.py). The initial publication checks used saved results and synthetic inputs. The subsequent reconstruction review above used archived inputs and daily portfolio histories. The daily files remain private. The public scripts reproduce the table-level checks.
 
 ## Extended exposure diagnostics
 
@@ -141,7 +166,7 @@ The [capacity table](14-capacity-80.csv) shows why three strategies could never 
 
 ### Recorded validation
 
-The original pilot output reports zero missing signal dates or assets in the historical industry alignment (2,766 by 782), five of five synthetic allocation tests passed, 56 of 56 configurations completed, zero blocked configurations and seven of seven baseline controls passed. It reports preservation of stock and industry caps, original selections and zero-exposure signals. Original volatility targeting was not preserved when allocation increased. No broker orders, leverage or production approval were reported. These are saved-run checks, not a new historical replay.
+The original pilot output reports zero missing signal dates or assets in the historical industry alignment (2,766 by 782), five of five synthetic allocation tests passed, 56 of 56 configurations completed, zero blocked configurations and seven of seven baseline controls passed. It reports preservation of stock and industry caps, original selections and zero-exposure signals. Original volatility targeting was not preserved when allocation increased. No broker orders, leverage or production approval were reported. These statements describe the original pilot logs. The December 16 review separately checked the daily histories and all 105 target statistics for the seven pilot strategies.
 
 ### Additional evidence
 
