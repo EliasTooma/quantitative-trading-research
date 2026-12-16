@@ -1,1 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" fill="#18334b"><text x="24" y="32" font-size="23" font-weight="bold">Scheduled target attainment by strategy</text><text x="24" y="56" font-size="13">Percentage of scheduled target weights reaching the requested minimum, before execution</text><text x="312" y="91" text-anchor="middle" font-size="13">50%</text><text x="400" y="91" text-anchor="middle" font-size="13">60%</text><text x="488" y="91" text-anchor="middle" font-size="13">70%</text><text x="576" y="91" text-anchor="middle" font-size="13">80%</text><text x="664" y="91" text-anchor="middle" font-size="13">90%</text><text x="752" y="91" text-anchor="middle" font-size="13">95%</text><text x="840" y="91" text-anchor="middle" font-size="13">100%</text><text x="258" y="117" text-anchor="end" font-size="13">SECTOR BALANCED</text><rect x="270" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="117" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="117" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="488" y="117" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="534" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="576" y="117" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="622" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="664" y="117" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="710" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="117" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="99" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="117" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="147" text-anchor="end" font-size="13">SECTOR GROWTH</text><rect x="270" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="147" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="147" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="488" y="147" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="534" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="576" y="147" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="622" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="664" y="147" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="710" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="147" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="129" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="147" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="177" text-anchor="end" font-size="13">SECTOR SCORE</text><rect x="270" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="177" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="177" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.6993185"/><text x="488" y="177" text-anchor="middle" font-size="12" fill="white">82.6%</text><rect x="534" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="576" y="177" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="622" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="664" y="177" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="710" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="177" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="159" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="177" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="207" text-anchor="end" font-size="13">SECTOR LOW VOL</text><rect x="270" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="207" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="207" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.6993185"/><text x="488" y="207" text-anchor="middle" font-size="12" fill="white">82.6%</text><rect x="534" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="576" y="207" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="622" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="664" y="207" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="710" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="207" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="189" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="207" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="237" text-anchor="end" font-size="13">RECOVERY</text><rect x="270" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.83"/><text x="312" y="237" text-anchor="middle" font-size="12" fill="white">100.0%</text><rect x="358" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.83"/><text x="400" y="237" text-anchor="middle" font-size="12" fill="white">100.0%</text><rect x="446" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.83"/><text x="488" y="237" text-anchor="middle" font-size="12" fill="white">100.0%</text><rect x="534" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="576" y="237" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="622" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="664" y="237" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="710" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="237" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="219" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="237" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="267" text-anchor="end" font-size="13">STRICT TREND</text><rect x="270" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="267" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="267" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="488" y="267" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="534" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="576" y="267" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="622" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="664" y="267" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="710" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="267" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="249" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="267" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><text x="258" y="297" text-anchor="end" font-size="13">RISK SECTOR</text><rect x="270" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="312" y="297" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="358" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.727727"/><text x="400" y="297" text-anchor="middle" font-size="12" fill="white">86.4%</text><rect x="446" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="488" y="297" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="534" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="576" y="297" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="622" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.7049997499999999"/><text x="664" y="297" text-anchor="middle" font-size="12" fill="white">83.3%</text><rect x="710" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="752" y="297" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text><rect x="798" y="279" width="84" height="27" fill="#067b74" fill-opacity="0.08"/><text x="840" y="297" text-anchor="middle" font-size="12" fill="#18334b">0.0%</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398">
+<title>How often did the target weights reach the requested minimum?</title>
+<rect x="0" y="0" width="960" height="398" rx="3" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="38" text-anchor="start" font-size="23" font-weight="700" fill="#17334b">How often did the target weights reach the requested minimum?</text>
+<text x="26" y="64" text-anchor="start" font-size="14" font-weight="400" fill="#486075">Each cell shows the share of 132 scheduled rebalances before execution. Columns show requested minimum exposure.</text>
+<text x="279" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">50%</text>
+<text x="377" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">60%</text>
+<text x="475" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">70%</text>
+<text x="573" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">80%</text>
+<text x="671" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">90%</text>
+<text x="769" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">95%</text>
+<text x="867" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#17334b">100%</text>
+<text x="215" y="135" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Sector Balanced</text>
+<rect x="233" y="114" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="114" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="114" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="527" y="114" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="573" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="625" y="114" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="671" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="723" y="114" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="114" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="173" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Sector Growth</text>
+<rect x="233" y="152" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="152" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="152" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="527" y="152" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="573" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="625" y="152" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="671" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="723" y="152" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="152" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="211" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Sector Score</text>
+<rect x="233" y="190" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="190" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="190" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="white">82.6%</text>
+<rect x="527" y="190" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="573" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="625" y="190" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="671" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="723" y="190" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="190" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="249" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Sector Low Vol</text>
+<rect x="233" y="228" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="228" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="228" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="white">82.6%</text>
+<rect x="527" y="228" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="573" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="625" y="228" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="671" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="723" y="228" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="228" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="287" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Recovery</text>
+<rect x="233" y="266" width="92" height="32" rx="3" fill="#07554e"/>
+<text x="279" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="white">100.0%</text>
+<rect x="331" y="266" width="92" height="32" rx="3" fill="#07554e"/>
+<text x="377" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="white">100.0%</text>
+<rect x="429" y="266" width="92" height="32" rx="3" fill="#07554e"/>
+<text x="475" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="white">100.0%</text>
+<rect x="527" y="266" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="573" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="625" y="266" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="671" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="723" y="266" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="266" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="325" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Strict Trend</text>
+<rect x="233" y="304" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="304" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="304" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="527" y="304" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="573" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="625" y="304" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="671" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="723" y="304" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="304" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<text x="215" y="363" text-anchor="end" font-size="14" font-weight="400" fill="#17334b">Risk Sector</text>
+<rect x="233" y="342" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="279" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="331" y="342" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="377" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="white">86.4%</text>
+<rect x="429" y="342" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="475" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="527" y="342" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="573" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="625" y="342" width="92" height="32" rx="3" fill="#08766e"/>
+<text x="671" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="white">83.3%</text>
+<rect x="723" y="342" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="769" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+<rect x="821" y="342" width="92" height="32" rx="3" fill="#e8eef2"/>
+<text x="867" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#17334b">0.0%</text>
+</g></svg>
