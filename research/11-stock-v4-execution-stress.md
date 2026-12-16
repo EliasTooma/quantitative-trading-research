@@ -51,7 +51,7 @@ Saved output reports 180 exact baseline wrapper reconciliations (maximum differe
 - [Machine-readable qualification results](11-preliminary-qualification.csv): 34 of 45 preliminary passes, verified against saved Cell 43B output.
 - [Scenario parameters](11-stress-parameters.csv), [execution functions](source/11/38_execution_functions.py), [aggregate analysis notebook](../notebooks/11-execution-stress.ipynb), and [chart reproduction script](11-execution-charts.py).
 
-Saved Cell 43B summary reports 8,573 profitable evaluations and 1,187 qualified evaluations out of 8,640. These are historical simulation evaluations, not independent trades or live performance. The saved notebook prints selected robustness leaders rather than the complete 8,640-row results. Full per-period and per-policy results require original saved artifacts or an authorized replay. No independent historical replay has been performed for this publication.
+Saved Cell 43B summary reports 8,573 profitable evaluations and 1,187 qualified evaluations out of 8,640. These are historical simulation evaluations, not independent trades or live performance. The saved notebook prints selected robustness leaders rather than the complete 8,640-row results. The full per-period and per-policy results were subsequently recovered from the original saved CSV and are linked below; reproducing the underlying historical trades still requires the upstream research environment and an authorized replay. No independent historical replay has been performed for this publication.
 
 ## Recovered full evaluation artifact
 
