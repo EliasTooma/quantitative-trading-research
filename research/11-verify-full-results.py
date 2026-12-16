@@ -9,6 +9,10 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("csv", type=Path)
     args = p.parse_args()
+    raw = args.csv.read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    if len(raw) != 4886484 or digest != "a94ed02ba2613acb654306124886939e84637559f0d2ac1e6521e8336ef5964a":
+        raise ValueError("CSV does not match the documented original artifact")
     d = pd.read_csv(args.csv)
     assert d.shape == (8640, 39)
     keys = ["Strategy", "Scenario", "Period", "Cash Policy"]
@@ -21,7 +25,7 @@ def main():
     for c, n in [("Profitable", 8573), ("Research Target Pass", 1187)]:
         assert pd.api.types.is_bool_dtype(d[c])
         assert int(d[c].sum()) == n
-    print("SHA-256:", hashlib.sha256(args.csv.read_bytes()).hexdigest())
+    print("SHA-256:", digest)
     print(d.groupby(["Period", "Cash Policy"])[["Profitable", "Research Target Pass"]].sum())
     print("Full evaluation structure and count checks: PASS")
 
