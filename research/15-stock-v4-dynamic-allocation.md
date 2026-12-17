@@ -52,13 +52,52 @@ Risk sector BULL_90 and BULL_100 both displayed 10.9964% annualized return, 0.62
 
 SPY and QQQ annualized returns were 13.416631% and 18.493213% respectively. Neither benchmark was exceeded. The cell recovered each benchmark from the median of portfolio annual return minus annual excess return across the 595 rows of the 43K.8G grid. The benchmarks are frictionless and do not match portfolio risk.
 
+## Daily equity and drawdowns · December 16, 2026
+
+BULL_90 increased annualized returns for seven of the nine strategies. Six of those seven also had deeper maximum drawdowns. The recovery strategy was the exception. Its maximum drawdown narrowed from 30.83% to 30.55%. Mean reversion and pullback reused their original targets.
+
+The charts compare each strategy with its own original policy. BULL_90 is shown because it tied BULL_100 for the highest displayed median annualized return while keeping the original recovery allocation. This comparison was selected after reviewing the results.
+
+![Daily portfolio values from 2015 through 2025 for all nine strategies under the original and BULL_90 policies](../Charts/71-study-15-equity.png)
+
+Risk sector ended at $15,714 under BULL_90 versus $9,887 under the original policy. Both series reached the peak preceding their deepest decline on September 27, 2018. BULL_90 lost more from that peak, yet regained it 28 trading sessions sooner.
+
+![Daily drawdowns for nine strategies. Sector growth, balanced, low volatility and score show pronounced declines under BULL_90 in 2024.](../Charts/72-study-15-drawdown.png)
+
+### How long did recovery take?
+
+| Strategy | Policy | Maximum drawdown | Trough | Regained prior peak | Sessions from peak to recovery |
+|---|---|---:|---|---|---:|
+| Risk sector | Original | −15.25% | 2018-12-24 | 2020-11-24 | 544 |
+| Risk sector | BULL_90 | −25.16% | 2020-03-16 | 2020-10-15 | 516 |
+| Sector growth | Original | −28.39% | 2024-08-05 | 2025-07-18 | 1,091 |
+| Sector growth | BULL_90 | −44.09% | 2024-08-05 | 2025-12-09 | 1,191 |
+| Sector low volatility | BULL_90 | −39.10% | 2024-08-05 | Still below peak | — |
+| Sector score | BULL_90 | −35.39% | 2024-08-05 | Still below peak | — |
+
+Across all ten policies, the deepest loss was 45.39% for sector growth under DYNAMIC_C and DYNAMIC_D. Those two paths were effectively identical. They fell from a March 15, 2021 peak to an August 5, 2024 trough and regained the peak on December 10, 2025.
+
+All nine original strategies recovered from their deepest drawdown by December 31, 2025. Under every alternative policy, sector low volatility and sector score remained below the peak preceding their largest loss. These 18 configurations share strategies and dates, so they do not represent 18 independent events.
+
+The [drawdown table for all 90 configurations](15-drawdown-episodes.csv) reports the deepest episode for each policy. Drawdown equals closing equity divided by the highest equity reached so far, minus one. The starting $5,000 counts as the first peak. The episode starts on the last date at that peak before the first deepest trough. Recovery is the first subsequent close at or above the peak. Session counts exclude the starting date. An open episode has no observed recovery date or completed recovery duration.
+
+### Reconstruction checks
+
+The original pilot saved summaries. The December 16 reconstruction produced 67 simulated paths across 2,766 sessions, totaling 185,322 daily records. The other 23 configurations reused target results. All 90 summaries matched the archived results. Recomputing 13 metrics per simulated path yielded 871 matches within an absolute tolerance of 1e-8.
+
+Seven original-policy paths matched the Study 14 comparison files exactly across 23 daily fields. Four comparison files were Study 14 reconstructions and three were later zero-interest controls.
+
+Nine disjoint pairs of simulated paths differed by less than one cent on every session. Grouping those pairs leaves **58 distinguishable equity paths** at this threshold. This comparison measures daily balances. The original count of 67 simulations uses scheduled target weights. Policy medians retain all nine strategies.
+
+The [daily analysis script](15-daily-analysis.py) checks the reconstruction archive and generates both charts and the episode table. It requires the private archive. The original daily histories were unavailable for direct comparison, so summary agreement cannot establish identical historical paths or fills. The reconstruction used the same historical sample and hypothetical settlement assumptions.
+
 ## Validation and limitations
 
-The original run reported 90 completed configurations, 67 actual simulations, 23 identical-target reuses, zero blockers and nine original controls passed. The four saved Parquet tables (90 results, 10 aggregate, 67 unique results, 357 position-count rows) reportedly passed exact readback. Original research integrity passed. No production approval, broker orders, independent holdout, verified settlement timing or automatic research pointer advancement was reported. Individual equity curves were not saved. The related strategies and policies share the same historical sample; no independent significance claim is made.
+The original run reported 90 completed configurations, 67 actual simulations, 23 identical-target reuses, zero blockers and nine original controls passed. The four saved Parquet tables (90 results, 10 aggregate, 67 unique results, 357 position-count rows) reportedly passed exact readback. Original research integrity passed. No production approval, broker orders, independent holdout, verified settlement timing or automatic research pointer advancement was reported. The original pilot did not save individual equity curves. The related strategies and policies share the same historical sample; no independent significance claim is made.
 
 ## Evidence and reproduction
 
-A December 16, 2026 audit matched the four full-precision CSVs to the original Parquet values and reproduced all ten policy summaries. All nine original controls matched the 21-session COMBINED_21 results from Study 13 across 11 metrics each. The audit checked saved summaries only. The charts now use full-precision medians and round labels once.
+A December 16, 2026 audit matched the four full-precision CSVs to the original Parquet values and reproduced all ten policy summaries. All nine original controls matched the 21-session COMBINED_21 results from Study 13 across 11 metrics each. That initial audit checked saved summaries only. The policy charts use full-precision medians and round labels once.
 
 The initial public tables are rounded transcriptions of the December 14, 2026 Cell 43K.8I.3 output. Full-precision CSV exports and the recovered source are now also available below.
 
@@ -69,7 +108,7 @@ The initial public tables are rounded transcriptions of the December 14, 2026 Ce
 - [Regime diagnostics](15-regimes.csv), [policy definitions](15-policies.csv), [sanitized final validation summary](15-validation.json).
 - [Shared execution engine](source/10/43K_8B_execution_engine.py) and [prior allocation pilot](source/14/43K_8I_1_pilot.py) provide upstream context, not the exact Cell 43K.8I.3 implementation.
 
-The four original Parquet artifacts were recovered on December 15, 2026 and converted to CSV in Colab. The original manifest is retained for provenance; it refers to the original files, not the converted CSVs. Full historical replay remains unverified.
+The four original Parquet artifacts were recovered on December 15, 2026 and converted to CSV in Colab. The original manifest is retained for provenance; it refers to the original files, not the converted CSVs. The later daily reconstruction is documented above.
 
 Run [15-analysis.py](15-analysis.py) with `python research/15-analysis.py` to check the rounded public tables, regime counts and full-precision medians; add `--output dynamic_charts` with Matplotlib installed to regenerate four charts (styling differs). This is newly authored aggregate analysis, not the original trading logic.
 
@@ -87,4 +126,4 @@ The recovered specification confirms stock caps of 12% for SINGLE_SECTOR_SCORE a
 - [15-publication-manifest.json](15-publication-manifest.json)
 - [15-specification.json](15-specification.json)
 
-The original source requires notebook state, including the 43K.8I.2 preparation summary, signal dates, target weights, industry classifications, execution inputs and prior results. The public files support summary verification. A full replay requires those additional inputs. The original Parquet binaries are not published here; the CSV exports contain the 524 recovered rows. The publication manifest records the supplied content checksums under the renamed filenames.
+The original source requires notebook state, including the 43K.8I.2 preparation summary, signal dates, target weights, industry classifications, execution inputs and prior results. The public files support summary verification. Repeating the historical simulations requires those additional inputs. The original Parquet binaries are not published here; the CSV exports contain the 524 recovered rows. The publication manifest records the supplied content checksums under the renamed filenames.
