@@ -1,0 +1,36 @@
+{
+  "strategies": {
+    "SINGLE_MEAN_REVERSION": "MEAN_REVERSION",
+    "SINGLE_RISK_SECTOR": "RISK_SECTOR_HYBRID"
+  },
+  "position_limits": [
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+  ],
+  "policies": {
+    "ORIGINAL_EXPOSURE": null,
+    "MIN_60": 0.6,
+    "MIN_70": 0.7,
+    "MIN_80": 0.8,
+    "MIN_90": 0.9,
+    "MIN_95": 0.95,
+    "MIN_100": 1.0,
+    "DYNAMIC": "DYNAMIC"
+  },
+  "frequency": 21,
+  "initial_capital": 5000.0,
+  "stock_cap": 0.15,
+  "industry_cap": 0.3,
+  "fee_rate": 0.0001,
+  "slippage_rate": 0.0005,
+  "distribution_settlement_sessions": 21,
+  "terminal_settlement_sessions": 21,
+  "missing_terminal_policy": "STRICT",
+  "settlement_assumptions_hypothetical": true,
+  "cash_interest": 0,
+  "broker_execution": false
+}
