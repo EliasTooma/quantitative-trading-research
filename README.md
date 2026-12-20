@@ -57,3 +57,4 @@ Selected research logic and sanitized source code may be published. Credentials,
 - [14 — Stock V4 capital deployment and exposure limits](research/14-stock-v4-capital-deployment.md)
 - [15 — Stock V4 dynamic capital allocation](research/15-stock-v4-dynamic-allocation.md) — includes original source, full-precision results, reconstructed daily equity and drawdown charts, and [recovery dates for all 90 configurations](research/15-drawdown-episodes.csv).
 - [16 — Stock V4 position limits and capital allocation](research/16-stock-v4-position-limits.md) — [96 configurations](research/16-results.csv) and [drawdown recoveries](research/16-drawdowns.csv).
+- [17 — Stock V4 cash interest and reinvestment](research/17-stock-v4-cash.md) — [full results and earlier-vintage comparisons](research/17-results.csv).
