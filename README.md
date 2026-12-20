@@ -60,3 +60,4 @@ Selected research logic and sanitized source code may be published. Credentials,
 - [17 — Stock V4 cash interest and reinvestment](research/17-stock-v4-cash.md) — [full results and earlier-vintage comparisons](research/17-results.csv).
 - [18 — Stock V4 average exposure benchmarks](research/18-average-exposure.md) — [1,104 comparisons](research/18-results.csv).
 - [19 — Stock V4 daily exposure matching](research/19-daily-exposure.md) — [annual comparisons](research/19-annual.csv).
+- [20 — Stock V4 statistical robustness](research/20-statistical-robustness.md) — [primary results](research/20-statistical_summary.csv).
