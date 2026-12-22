@@ -1,0 +1,4 @@
+# Keep the byte-level publication manifest stable on Windows.
+research/15-* text eol=lf
+explorer.html text eol=lf
+tools/viewer.html text eol=lf

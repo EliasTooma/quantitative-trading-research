@@ -28,3 +28,7 @@ The weights use the full sample. An investor could not know them in advance. The
 ## Reproduction
 
 Run [18-analysis.py](18-analysis.py) with NumPy, pandas and Matplotlib to verify [all 12 groups](18-summary.csv) and regenerate the chart. The [benchmark cell](18-benchmark-cell.py) and [reconciliation cell](18-reconciliation-cell.py) preserve the notebook logic with relative storage paths. They require upstream Stock V4 state, licensed inputs and the original benchmark series.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (18 average exposure). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

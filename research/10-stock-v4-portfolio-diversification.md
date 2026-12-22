@@ -102,3 +102,7 @@ These are notebook-cell exports, not standalone programs. Private storage paths 
 The saved 43K.8I.4B output reports 14 previously completed configurations reproduced, two halt-aware configurations completed, zero remaining blockers, exact portfolio result readback and maximum final-equity reconciliation error of zero. The original private results artifact was reported with SHA-256 `ca62821db11eec509725e08023cd987247e3b158f37eeaad52e0847a4d319e04`. This hash identifies the original artifact, not the rounded public CSV. No automatic checkpoint advancement was reported.
 
 Both strategies had their shallowest maximum drawdown at MAX_10: −17.3833% for mean reversion and −13.8121% for risk sector. The corresponding mean actual position counts were 7.6381 and 9.9935. A position limit is a ceiling, not a guaranteed holding count.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (10 stock v4 portfolio diversification). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

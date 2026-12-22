@@ -176,3 +176,7 @@ The original pilot output reports zero missing signal dates or assets in the his
 - [Target attainment](14-attainment.csv) — seven strategies and seven requested minimums, derived from the published pilot results.
 
 The supplemental SVGs visualize these tables. The original diagnostic source generates the annual and distribution tables from the private runtime. Reconstructing those two tables independently requires the original daily targets.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (14 stock v4 capital deployment). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

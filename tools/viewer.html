@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exposure matched returns | Elias Tooma</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:960px;background:#f4f6fa;color:#142942;font:16px/1.5 system-ui;padding:4vw 18px;font-variant-numeric:tabular-nums}
+header,section{border-radius:14px;padding:clamp(14px,3vw,30px);margin-bottom:16px;background:white}
+header{background:#102a45;color:white}small{letter-spacing:.12em;color:#95e3dc}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,36px)}h2{font-size:20px}
+nav,#metrics{display:grid;grid-template-columns:2fr 1fr;gap:12px}label{min-width:0}select{display:block;width:100%;padding:10px;border:0;border-radius:6px;font:inherit;margin-top:5px;color:#102a45;background:white}
+#metrics{grid-template-columns:repeat(3,1fr);margin-bottom:14px}strong{display:block;font-size:24px}article{background:#eaf1f7;padding:12px;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;padding:6px 2px;border-bottom:1px solid #e4e9ee}td:first-child,th:first-child{text-align:left}
+.bar{width:40%;background:linear-gradient(90deg,transparent 49.8%,#a2acbb 50%,transparent 50.2%)}i{height:12px;display:block;border-radius:2px}footer{font-size:14px}
+@media(max-width:600px){nav{grid-template-columns:1fr}#metrics{grid-template-columns:1fr 1fr}strong{font-size:19px}.bar{width:22%}article{font-size:14px}table{font-size:12px}}
+</style>
+<header><small>ELIAS TOOMA &nbsp; / &nbsp; STOCK V4 &nbsp; 2015–2025</small>
+<h1>Did stock selection add value?</h1>
+<p>Compare each portfolio with a fund that follows its daily stock, cash and receivable weights. All results are simulated.</p>
+<nav><label>Portfolio · holding limit · allocation rule<select id="portfolio"></select></label>
+<label>Matched fund<select id="fund"><option>SPY</option><option>QQQ</option></select></label></nav></header>
+<noscript>Enable JavaScript to view the local tables.</noscript>
+<section aria-live="polite"><div id="metrics"></div><p id="interval"></p>
+<table><thead><tr><th>Risk and wealth</th><th>Portfolio</th><th>Matched</th></tr></thead><tbody id="risk"></tbody></table></section>
+<section><h2 id="title"></h2><p>Annual return differences in percentage points (pp). Positive gaps extend right of zero. All views use the same scale.</p>
+<table><thead><tr><th>Year</th><th>Portfolio</th><th>Matched</th><th>Gap</th><th class="bar">+45 pp</th></tr></thead><tbody id="annual"></tbody></table></section>
+<footer>¹ Starting capital of $5,000. Source · Studies 19 and 20. The portfolio pays modeled trading costs. The benchmark rebalances without costs. The holding limit is a ceiling and exposure can fall below the requested minimum. All five portfolios were selected after reviewing the sample. None of the ten comparisons established a statistically significant advantage. No live performance or independent holdout.</footer>
+<script>
+"use strict";
+const data=/*DATA*/;
+const get=id=>document.getElementById(id), portfolio=get("portfolio"), fund=get("fund");
+const label=r=>(r.Strategy==="SINGLE_MEAN_REVERSION"?"Mean reversion":"Risk sector")+" · "+r["Position Limit"]+" · "+r.Policy.replace("MIN_","")+"%";
+for(const r of data.filter(r=>r.Benchmark==="SPY")) portfolio.add(new Option(label(r)));
+portfolio.selectedIndex=2;
+const fmt=(n,s="%")=>Number(n).toFixed(2)+s;
+const money=n=>Number(n).toLocaleString("en-US",{style:"currency",currency:"USD"});
+function add(id,values){
+ const row=get(id).insertRow();
+ for(const text of values)row.insertCell().textContent=text;
+ return row;
+}
+function draw(){
+ const r=data.find(r=>label(r)===portfolio.value&&r.Benchmark===fund.value);
+ for(const id of ["metrics","risk","annual"])get(id).replaceChildren();
+ for(const [name,value] of [["Portfolio CAGR",fmt(r["Strategy CAGR %"])],[fund.value+" matched CAGR",fmt(r["Dynamic Benchmark CAGR %"])],["Annualized gap",fmt(r["Residual Advantage PP"]," pp")]]){
+  const box=document.createElement("article"),number=document.createElement("strong");
+  box.textContent=name;number.textContent=value;box.append(number);get("metrics").append(box);
+ }
+ get("interval").textContent="95% block bootstrap interval for the CAGR gap spans "+fmt(r["Bootstrap Lower 95 PP"],"")+" to "+fmt(r["Bootstrap Upper 95 PP"]," pp")+". The separate test of mean daily excess return gives p = "+Number(r["HAC P Value"]).toFixed(3)+" (HAC, 21 lags).";
+ add("risk",["Sharpe",fmt(r["Strategy Sharpe RF"],""),fmt(r["Dynamic Sharpe RF"],"")]);
+ add("risk",["Max drawdown",fmt(r["Strategy Drawdown %"]),fmt(r["Dynamic Drawdown %"])]);
+ add("risk",["Ending wealth¹",money(r["Strategy Final Equity"]),money(r["Dynamic Final Equity"])]);
+ get("title").textContent="Ahead of matched "+fund.value+" in "+r.years.filter(y=>+y["Excess Return PP"]>0).length+" of 11 years";
+ for(const y of r.years){
+  const n=+y["Excess Return PP"],cell=add("annual",[y.Year,fmt(y["Strategy Return %"]),fmt(y["Matched Return %"]),fmt(n,"")]).insertCell();
+  cell.className="bar";const bar=document.createElement("i");
+  bar.style.width=Math.abs(n)*50/45+"%";bar.style.marginLeft=50+Math.min(n,0)*50/45+"%";
+  bar.style.background=n>=0?"#03786e":"#b74a28";cell.append(bar);
+ }
+}
+portfolio.onchange=fund.onchange=draw;draw();
+</script></html>

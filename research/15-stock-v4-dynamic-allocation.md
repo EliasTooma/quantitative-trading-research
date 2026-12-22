@@ -127,3 +127,7 @@ The recovered specification confirms stock caps of 12% for SINGLE_SECTOR_SCORE a
 - [15-specification.json](15-specification.json)
 
 The original source requires notebook state, including the 43K.8I.2 preparation summary, signal dates, target weights, industry classifications, execution inputs and prior results. The public files support summary verification. Repeating the historical simulations requires those additional inputs. The original Parquet binaries are not published here; the CSV exports contain the 524 recovered rows. The publication manifest records the supplied content checksums under the renamed filenames.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (15 stock v4 dynamic allocation). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

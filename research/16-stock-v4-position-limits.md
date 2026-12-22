@@ -44,3 +44,7 @@ The original daily histories and individual fills were unavailable for direct co
 - [Experiment specification](16-specification.json) and [original receipt with local path removed](16-receipt.json)
 - [Original notebook cell with a relative output directory](16-original-source.py) requires the upstream Stock V4 notebook state and licensed inputs.
 - [Public analysis script](16-analysis.py) checks the tables and regenerates the grid chart. From the repository root, run `python research/16-analysis.py` with NumPy, pandas and Matplotlib installed and assertions enabled. The daily chart uses private reconstructed series and cannot be regenerated from summary tables alone.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (16 stock v4 position limits). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

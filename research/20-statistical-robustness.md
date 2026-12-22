@@ -27,3 +27,7 @@ Selection came after inspecting the same historical sample. The Holm adjustment 
 - [Rolling windows](20-rolling_tests.csv), [single-year exclusions](20-leave_one_year_out.csv), [two-year exclusions](20-leave_two_years_out.csv) and [subperiods](20-subperiod_tests.csv)
 
 Run [20-analysis.py](20-analysis.py) with pandas, NumPy and Matplotlib to verify the published tables and rebuild the chart. The [test implementation](20-tests.py) adapts cell 43K.8K.3 to take a private paired daily Parquet file and a new output directory as arguments. It also needs PyArrow, statsmodels and [19-results.csv](19-results.csv) alongside the script. The original seven saved tables matched the recomputation. Independent calculations also checked the HAC standard errors and p-values.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (20 statistical robustness). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

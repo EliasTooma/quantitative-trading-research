@@ -75,3 +75,7 @@ The saved 43K.8G comparison reports 595 of 595 final-equity matches, maximum equ
 | QQQ | 18.4932% | 0.8824 | −35.1225% | $32,199.0915 |
 
 Values are transcribed at the displayed precision from the saved 43K.8G output. Benchmark exposure and modeled costs differ from the strategy portfolios.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (12 stock v4 rebalancing). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

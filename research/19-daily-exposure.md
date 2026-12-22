@@ -29,3 +29,7 @@ The audit matched five portfolio histories to the Study 17 replay, checked lagge
 [Full comparisons](19-results.csv) · [Annual results](19-annual.csv) · [Consistency by portfolio](19-consistency.csv)
 
 Run [19-analysis.py](19-analysis.py) with NumPy, pandas and Matplotlib to reconcile annual returns to ending capital, verify rankings and rebuild the figure. The [notebook cell](19-dynamic-cell.py) requires the original research environment, prior cells and licensed inputs. Storage paths are relative and the allocation checksum references the public Study 16 function.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (19 daily exposure). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.

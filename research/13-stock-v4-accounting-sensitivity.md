@@ -100,3 +100,7 @@ For a historical simulation, define the wrapper in the original notebook namespa
 ## Recorded final review checks
 
 The saved 43K.8H.1 review reports capital identity verified, annualization matched with maximum difference of 0.0 percentage points, benchmark comparison completed, original research integrity passed, 5,355 configurations reviewed and 595 matched portfolios. The review ran zero new backtests and submitted zero broker orders. These are original recorded checks; they do not establish actual settlement dates or independent out-of-sample validity.
+
+---
+
+Wharton Research Data Services (WRDS) was used in preparing Quantitative Trading Research (13 stock v4 accounting sensitivity). This service and the data available thereon constitute valuable intellectual property and trade secrets of WRDS and/or its third-party suppliers.
